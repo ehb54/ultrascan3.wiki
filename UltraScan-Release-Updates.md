@@ -10,5 +10,5 @@
  * Bug fixes and feature enhancements in the GMP analysis software
 
 ### Enhancements
- * New noise processing software from Saeed
+ * New noise processing software. 
  * New analysis job manager. The previous version could get congested under heavy load. This has been rewritten and provides more job specific management tools.
