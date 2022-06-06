@@ -1,0 +1,14 @@
+## 2022-Q2 Updates
+
+### Critical updates
+ * Fixed an issue with record counters in GMP Autoflow that could cause a loss of historical data.
+
+### Security Updates
+ * Operating system upgrade to Oracle Linux 8.6 [release notes](https://docs.oracle.com/en/operating-systems/oracle-linux/8/relnotes8.6/) or RedHat 8.6 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.6_release_notes/index)
+
+### Bug Fixes
+ * Bug fixes and feature enhancements in the GMP analysis software
+
+### Enhancements
+ * New noise processing software from Saeed
+ * New analysis job manager. The previous version could get congested under heavy load. This has been rewritten and provides more job specific management tools.
