@@ -1,3 +1,15 @@
+## 2022-Q3 updates
+
+### Critical updates
+
+### Security Updates
+
+### Bug Fixes
+ * Repeated emails on timeouts
+
+### New features
+ * Configurable run and submit timeouts for analysis jobs
+
 ## 2022-Q2 Updates
 
 ### Critical updates
