@@ -1,6 +1,7 @@
 ## 2022-Q3 updates
 
 ### Critical updates
+ * If an administrator submitted analysis jobs as another user using a certain unusual sequence of steps, the models generated would have the wrong ownership (they would belong to the administrator instead of user) making them unusable. 
 
 ### Security Updates
 
