@@ -10,6 +10,7 @@
 
 ### New features
  * Configurable run and submit timeouts for analysis jobs
+ * Support for Discrete Model GA Monte Carlo Parallel Threads 
 
 ## 2022-Q2 Updates
 
