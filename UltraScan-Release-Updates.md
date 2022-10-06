@@ -5,7 +5,8 @@
 
 ### Security Updates
  * Operating system update for latest patches
- * Oracle Linux systems - Conversion to RedHat kernel vs Oracle Kernel (Operating system remains Oracle Linux)
+ * Oracle Linux systems - Conversion to RedHat kernel vs Oracle's UEK Kernel
+   * due to ongoing bug with Oracle's UEK kernel  
 
 ### Bug Fixes
  * Repeated emails on timeouts
