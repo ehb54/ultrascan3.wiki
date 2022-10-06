@@ -4,6 +4,8 @@
  * If an administrator submitted analysis jobs as another user using a certain unusual sequence of steps, the models generated would have the wrong ownership (they would belong to the administrator instead of user) making them unusable. 
 
 ### Security Updates
+ * Operating system update for latest patches
+ * Oracle Linux systems - Conversion to RedHat kernel vs Oracle Kernel (Operating system remains Oracle Linux)
 
 ### Bug Fixes
  * Repeated emails on timeouts
