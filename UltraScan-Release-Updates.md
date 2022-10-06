@@ -7,6 +7,7 @@
 
 ### Bug Fixes
  * Repeated emails on timeouts
+ * Queue viewer delete job logic redone
 
 ### New features
  * Configurable run and submit timeouts for analysis jobs
