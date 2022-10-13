@@ -30,3 +30,4 @@
 ### Enhancements
  * New noise processing software. 
  * New analysis job manager. The previous version could get congested under heavy load. This has been rewritten and provides more job specific management tools.
+ * An option added in the GMP Autoflow framework to mark run as 'failed' and restart from acquisition phase and proceed through all stages; helpful when run stuck/failed for any (stage-specific) reason; does not require creation of new protocol and restarting from scratch.  
