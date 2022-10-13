@@ -11,10 +11,17 @@
 ### Bug Fixes
  * Repeated emails on timeouts
  * Queue viewer delete job logic redone
+ * Bug fixes and feature enhancements in the GMP analysis software: 
+    ** 4. EDIT stage -- proper plot generations reflecting excluded scans set in the protocol
+    ** 6. REPORT | GMP Report program -- added more flexibility in user controls on variety of generalized report items selections; also, a more logical separation of the report's sections..   
 
 ### New features
  * Configurable run and submit timeouts for analysis jobs
  * Support for Discrete Model GA Monte Carlo Parallel Threads 
+
+### Major Enhancements
+ *  An option added in the GMP Autoflow framework to mark run as 'failed' and restart from acquisition phase and proceed through all stages; helpful when run stuck/failed for any (stage-specific) reason; does not require creation of a new protocol and restarting from scratch.  
+
 
 ## 2022-Q2 Updates
 
@@ -30,4 +37,4 @@
 ### Enhancements
  * New noise processing software. 
  * New analysis job manager. The previous version could get congested under heavy load. This has been rewritten and provides more job specific management tools.
- * An option added in the GMP Autoflow framework to mark run as 'failed' and restart from acquisition phase and proceed through all stages; helpful when run stuck/failed for any (stage-specific) reason; does not require creation of new protocol and restarting from scratch.  
+ 
