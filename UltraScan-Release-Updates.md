@@ -1,3 +1,8 @@
+## 2023-Q1 updates (release pending)
+
+### Critical updates
+ * Autoflow analysis will get stuck on submission when only one channel parameter is defined. [Fixed](https://github.com/ehb54/us3lims_gridctl/commit/9a4393549a008b27917c69ee311829a617ef8059) 
+
 ## 2022-Q3 updates
 
 ### Critical updates
