@@ -11,6 +11,12 @@
 
 ### New features
  * [US-SOMO](https://somo.aucsolutions.com/) update to revision 6730
+ * GMP protocol editing feature introduced 
+
+### Bug fixes
+ * Mixed optical system runs would under certain circumstances fail to assign correct triple descriptions
+ * UltraScan Gradient Descent fitting algorithm - new initialization defaults for spectrum fitter for better convergence
+ * improved GUI interactions for UltraScan graph editing controls
 
 ## 2022-Q3 updates
 
