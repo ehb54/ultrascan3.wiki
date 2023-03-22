@@ -37,7 +37,12 @@
 
 ### New features
  * Configurable run and submit timeouts for analysis jobs
+ * ABDE fitter for automatically fitting ABDE experiments for AAV CsCl gradient sedimentation
  * Support for Discrete Model GA Monte Carlo Parallel Threads 
+ * Integration totals listed in ABDE fitter
+ * GMP Reporter - report readability improvements
+ * us_pseudoabsorbance noise processing module added
+ * MWL-fitter now has a residuals viewer for spectral deconvolutions
 
 ### Major Enhancements
  *  An option added in the GMP Autoflow framework to mark run as 'failed' and restart from acquisition phase and proceed through all stages; helpful when run stuck/failed for any (stage-specific) reason; does not require creation of a new protocol and restarting from scratch.  
