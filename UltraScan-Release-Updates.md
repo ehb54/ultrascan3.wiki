@@ -3,6 +3,13 @@
 ### Critical updates
  * Autoflow analysis will get stuck on submission when only one channel parameter is defined. [Fixed](https://github.com/ehb54/us3lims_gridctl/commit/9a4393549a008b27917c69ee311829a617ef8059) 
 
+### Security Updates
+ * Operating system update for latest patches
+ * User passwords longer than 15 characters would fail to connect to the database from the GUI. [Fixed](https://github.com/ehb54/ultrascan3/commit/1caf8d201c67e18b6a3f25d509b80371d10f7467)
+
+### New features
+ * [US-SOMO](https://somo.aucsolutions.com/) update to revision 6730
+
 ## 2022-Q3 updates
 
 ### Critical updates
