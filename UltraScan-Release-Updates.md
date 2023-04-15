@@ -10,6 +10,7 @@
 
 ### New features
  * A new functionality has been added which allows the saving and loading of plot configurations to and from JSON files, in order to produce plots with the exact same configuration.
+ * "Query Model RMSDs" is a new program to display the RMSD values for data modeling where it provides a flexible tool to sort RMSD values based on various options such as editing profile, analysis number, modeling method, and triple information in order to quickly compare the accuracy of different data modeling methods.
 
 ## 2023-Q1 updates
 
