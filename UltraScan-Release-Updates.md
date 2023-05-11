@@ -7,6 +7,7 @@
 
 ### Bug Fixes
  * The problem of resetting the frame color to its original/default state upon reopening the plot configuration has been resolved.
+ * Manual buffer correction flag was not being honored.
 
 ### New features
  * A new functionality has been added which allows the saving and loading of plot configurations to and from JSON files, in order to produce plots with the exact same configuration.
