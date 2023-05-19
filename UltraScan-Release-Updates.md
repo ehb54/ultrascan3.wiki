@@ -21,8 +21,8 @@
 ### Security Updates
  * Operating system update for latest patches
  * Operating system upgrade to Oracle Linux 8.7 [release notes](https://docs.oracle.com/en/operating-systems/oracle-linux/8/relnotes8.7/) or RedHat 8.7 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.7_release_notes/index)
-   * for updates performed after 19 May 2023:
-     * Operating system upgrade to Oracle Linux 8.8 [release notes](https://docs.oracle.com/en/operating-systems/oracle-linux/8/relnotes8.8/) or RedHat 8.8 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.8_release_notes/index)
+   * for RedHat system updates performed after 19 May 2023:
+     * Operating system upgrade to RedHat 8.8 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.8_release_notes/index)
 
  * User passwords longer than 15 characters would fail to connect to the database from the GUI. [Fixed](https://github.com/ehb54/ultrascan3/commit/1caf8d201c67e18b6a3f25d509b80371d10f7467)
 
