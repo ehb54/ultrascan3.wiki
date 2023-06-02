@@ -32,7 +32,7 @@
  * ABDE fitter for automatically fitting ABDE experiments for AAV CsCl gradient sedimentation
  * Support for Discrete Model GA Monte Carlo Parallel Threads 
  * GMP Reporter - report readability improvements
- * us_pseudoabsorbance noise processing module added
+ * Pseudo-absorbance noise processing module added for removal of time invariant noise from time invariant data
  * MWL-fitter now has a residuals viewer for spectral deconvolutions
 
 ### Bug fixes
