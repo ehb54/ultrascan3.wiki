@@ -4,6 +4,7 @@
 
 ### Security Updates
  * Operating system update for latest patches
+ * Email sending RFC5322 compliance patch
 
 ### Bug Fixes
  * The problem of resetting the frame color to its original/default state upon reopening the plot configuration has been resolved.
