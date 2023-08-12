@@ -13,6 +13,9 @@
 ### New features
  * A new functionality has been added which allows the saving and loading of plot configurations to and from JSON files, in order to produce plots with the exact same configuration.
  * "Query Model RMSDs" is a new program to display the RMSD values for data modeling where it provides a flexible tool to sort them based on various options such as editing profile, analysis number, modeling method, and triple information in order to quickly compare the accuracy of different data modeling methods.
+ * A new feature has been added to the LIMS service that allows any type of document to be uploaded into a LIMS database account by the user. Documents can be images, PDF file, word processor documents, etc., and can also be associated with projects, buffers, analytes, and solutions. Documents can be described, edited, deleted and added by the account holder.
+ * the ABDE experimental data analysis program now has a baseline correction feature to account for CsCl refractive errors.
+ * UltraScan GMP now includes electronic signatures and enhanced reporting features.
 
 ## 2023-Q1 updates
 
