@@ -1,9 +1,13 @@
-## 2023-Q2 updates (release pending)
+## 2023-Q3 updates (release pending)
 
 ### Critical updates
 
 ### Security Updates
  * Operating system update for latest patches
+     * Operating system upgrade to RedHat 8.8 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.8_release_notes/index)
+   * for Oracle Linux system updates performed after 3 June 2023:
+     * Oracle Linux 8.8 [release notes](https://docs.oracle.com/en/operating-systems/oracle-linux/8/relnotes8.8/)
+
  * Email sending RFC5322 compliance patch
 
 ### Bug Fixes
