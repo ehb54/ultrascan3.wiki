@@ -14,13 +14,21 @@
  * The problem of resetting the frame color to its original/default state upon reopening the plot configuration has been resolved.
  * Manual buffer correction flag was not being honored. This caused s20,W and D20,W corrections to be performed with regular water corrections, instead of the fixed density and viscosity values in the manual buffer setting.
  * GMP automatic editing of data now has an improved algorithm for initially determining the meniscus position that captures more exception cases when the loading volume doesn't match the protocol-provided value 
+ * GMP e-Signatures: bug fixed as to proper time to send first informative e-mail to assigned operator
+ * R&D data acquisition: bug fixed related to incorrect requirement for GMP submission form at 3. IMPORT stage
+ * Several bugs fixed reported by CodeQL
+ * GMP | 4. EDIT: long-standing bug fixed related to "Missing Edit Profiles" error in the 5. ANALYSIS stage
 
 ### New features
  * A new functionality has been added which allows the saving and loading of plot configurations to and from JSON files, in order to produce plots with the exact same configuration.
  * "Query Model RMSDs" is a new program to display the RMSD values for data modeling where it provides a flexible tool to sort them based on various options such as editing profile, analysis number, modeling method, and triple information in order to quickly compare the accuracy of different data modeling methods.
  * A new feature has been added to the LIMS service that allows any type of document to be uploaded into a LIMS database account by the user. Documents can be images, PDF file, word processor documents, etc., and can also be associated with projects, buffers, analytes, and solutions. Documents can be described, edited, deleted and added by the account holder.
  * the ABDE experimental data analysis program now has a baseline correction feature to account for CsCl refractive errors.
- * UltraScan GMP now includes electronic signatures and enhanced reporting features.
+ * UltraScan GMP now includes electronic signatures and enhanced reporting features. 
+ * New program developed to create global lists of reviewers and approvers
+ * US Protocol Development: audit trail generation steps (each stage submission forms, e-Signatures) are implemented for Development GMP runs
+ * GMP Reporting: Run Details now has temperature plot and temperature standard deviation, as requested by users
+ * GMP Reporting: Ultrascan version info is added to the report header
 
 ## 2023-Q1 updates
 
