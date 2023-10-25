@@ -29,6 +29,7 @@
  * US Protocol Development: audit trail generation steps (each stage submission forms, e-Signatures) are implemented for Development GMP runs
  * GMP Reporting: Run Details now has temperature plot and temperature standard deviation, as requested by users
  * GMP Reporting: Ultrascan version info is added to the report header
+ * New program "Audit Trail" developed showing logs and user interactions at all GMP stages
 
 ## 2023-Q1 updates
 
