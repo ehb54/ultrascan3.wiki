@@ -31,7 +31,7 @@
  * GMP Reporting: Run Details now has temperature plot and temperature standard deviation, as requested by users
  * GMP Reporting: Ultrascan version info is added to the report header
  * GMP Reporting: Integration limits for selected individual "Type-Method" (combined) distributions are shown as vertical lines for convenience
- * New program "Audit Trail" developed showing logs and user interactions at all GMP stages
+ * New program "Audit Trail" developed showing logs and user interactions at all GMP processing stages
 
 ## 2023-Q1 updates
 
