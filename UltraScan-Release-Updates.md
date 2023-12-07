@@ -26,7 +26,8 @@
  * the ABDE experimental data analysis program now has a baseline correction feature to account for CsCl refractive errors.
  * UltraScan GMP now includes electronic signatures and enhanced reporting features. 
  * New program developed to create global lists of reviewers and approvers
- * US Protocol Development: audit trail generation steps (each stage submission forms, e-Signatures) are implemented for Development GMP runs
+ * US Protocol Development: Audit trail generation steps (each stage submission forms, e-Signatures) are implemented for Development GMP runs
+ * US Protocol Development: Run name & label are both enforced to be pre-existing, original runName && label in the protocol development runs.
  * GMP Reporting: Run Details now has temperature plot and temperature standard deviation, as requested by users
  * GMP Reporting: Ultrascan version info is added to the report header
  * GMP Reporting: Integration limits for selected individual "Type-Method" (combined) distributions are shown as vertical lines for convenience
