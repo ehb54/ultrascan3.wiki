@@ -21,17 +21,17 @@
 
 ### New features
  * Addition of new buffer components to the UltraScan buffer tables which are commonly used in pharmaceutical formulations:
-> DTT 
-> HEPES 
-> L-alanine 
-> L-arginine
-> L-glycine 
-> L-histidine 
-> Sodium nitrate
-> Sodium perchlorate
-> Sorbitol
-> Tween-80
-> Water
+    1. DTT 
+    2. HEPES 
+    3. L-alanine 
+    4. L-arginine
+    5. L-glycine 
+    6. L-histidine 
+    7. Sodium nitrate
+    8. Sodium perchlorate
+    9. Sorbitol
+    10. Tween-80
+    11. Water
 Availability of these components allows more accurate density and viscosity corrections for s20,W and D20,W values.
  * Update of density and viscosity calculation for standard conditions (20 °C) for Water according to the latest published values (Density - old: 0.998234 g/ml, new: 0.998213 g/mL, see: Patek J, Hruby J, Klomfar J, Souckova M, Harvey AH (2009) Reference correlations for thermophysical properties of liquid water at 0.1 MPa. J Phys Chemical Ref Data 38:21–29. https://doi.org/10.1063/1.3043575, and Viscosity - old: 1.00194 cp, new: 1.0016 cp, see: Rukes B, Dooley RB (2020) Guideline on the use of fundamental physical constants and basic constants of water, IAPWS G5–01 (2020). Int Assoc Properties Water Steam 1–7. http://iapws.org/relguide/fundam.pdf). All density and viscosity calculations are now identical to the values reported in 2023 in the latest version of Sednterp (Philo JS. SEDNTERP: a calculation and database utility to aid interpretation of analytical ultracentrifugation and light scattering data. Eur Biophys J. 2023 Jul;52(4-5):233-266. doi: 10.1007/s00249-023-01629-0. Epub 2023 Feb 15. PMID: 36792822.)
  * A new functionality has been added which allows the saving and loading of plot configurations to and from JSON files, in order to produce plots with the exact same configuration.
