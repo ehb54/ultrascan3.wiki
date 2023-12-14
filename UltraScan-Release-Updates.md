@@ -36,17 +36,18 @@
     11. Water
 
  * Update of density and viscosity calculation for standard conditions (20 °C) for Water according to the latest published values (Density - old: 0.998234 g/ml, new: 0.998213 g/mL, see: Patek J, Hruby J, Klomfar J, Souckova M, Harvey AH (2009) Reference correlations for thermophysical properties of liquid water at 0.1 MPa. J Phys Chemical Ref Data 38:21–29. https://doi.org/10.1063/1.3043575, and Viscosity - old: 1.00194 cp, new: 1.0016 cp, see: Rukes B, Dooley RB (2020) Guideline on the use of fundamental physical constants and basic constants of water, IAPWS G5–01 (2020). Int Assoc Properties Water Steam 1–7. http://iapws.org/relguide/fundam.pdf). All density and viscosity calculations are now identical to the values reported in 2023 in the latest version of Sednterp (Philo JS. SEDNTERP: a calculation and database utility to aid interpretation of analytical ultracentrifugation and light scattering data. Eur Biophys J. 2023 Jul;52(4-5):233-266. doi: 10.1007/s00249-023-01629-0. Epub 2023 Feb 15. PMID: 36792822.). **Important:** Please understand that as a result of this update there may be slight differences in s20,w and D20,w values when plotting previously simulated models, and that methods for the temperature/buffer corrections for systems measured at different temperatures than 20C have also been updated. Manual buffers are not affected, and continue to be honored unadjusted.
- * Save plot configuration: This allows you to save your plot configurations into a JSON files an use it later to plot figures with the same style set before.
- * Query Model RMSDs: It is a new program to display the RMSD values for data modeling. It comes with a flexible tool to sort RMSD values based on various options such as editing profile, analysis number, modeling method, and triple information in order to quickly compare the accuracy of your analyses.
- * Supporting files web application: It allows any type of documents, zip files, and images to be uploaded into the LIMS database account. Supporting files are categorized by user based on project, buffer, analyte, and solution names. They are easily downloaded, edited, or deleted from the user LIMS account.
+ * Save plot configuration: This allows you to save your plot configurations into a JSON files and use the configuration later on to plot another figure in the same style.
+ * Query Model RMSDs: A new program used to display the RMSD values for UltraScan models. It includes a flexible tool to sort RMSD values based on various options such as editing profile, analysis number, modeling method, and triple information in order to quickly compare the accuracy of your analyses.
+ * LIMS server update - the LIMS now includes an option called _Supporting Files_: It allows any type of document, zip files, and images to be uploaded into the LIMS database account. Supporting files are categorized by user based on project, buffer, analyte, and solution names. They are easily downloaded, edited, or deleted from the user LIMS account. Selected file types can be viewed directly in the browser (e.g., PDF, image files, text files).
+ * The Spectral Analysis utility _Spectrum Fitter_ can now import data from the ThermoFisher Genesys 50 and Genesys S10 spectrophotometers directly.
  * The ABDE experimental data analysis program now has a baseline correction feature to account for CsCl refractive errors.
- * The ABDE normalization program has now capability to retrieved data from the LIMS database. 
+ * The ABDE normalization program has now capability to be retrieved data from the LIMS database. 
  * UltraScan GMP now includes electronic signatures and enhanced reporting features. 
  * New program developed to create global lists of reviewers and approvers
  * US Protocol Development: Audit trail generation steps (each stage submission forms, e-Signatures) are implemented for Development GMP runs
  * US Protocol Development: Run name & label are both enforced to be pre-existing, original runName && label in the protocol development runs.
  * GMP Reporting: Run Details now has temperature plot and temperature standard deviation, as requested by users
- * GMP Reporting: Ultrascan version info is added to the report header
+ * GMP Reporting: UltraScan version info is added to the report header
  * GMP Reporting: Integration limits for selected individual "Type-Method" (combined) distributions are shown as vertical lines for convenience
  * New program "Audit Trail" developed showing logs and user interactions at all GMP processing stages
 
