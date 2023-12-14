@@ -18,6 +18,8 @@
  * R&D data acquisition: bug fixed related to incorrect requirement for GMP submission form at 3. IMPORT stage
  * Several bugs fixed reported by CodeQL
  * GMP | 4. EDIT: long-standing bug fixed related to "Missing Edit Profiles" error in the 5. ANALYSIS stage
+ * Import experimental GUI program: The bugs related to editing runID and needing to restart the program to upload a new experiment are fixed.
+ * Buffer GUI program: The bug related to updating the viscosity and density of the new buffer is fixed.
 
 ### New features
  * Addition of new buffer components to the UltraScan buffer tables which are commonly used in pharmaceutical formulations. Availability of these components allows more accurate density and viscosity corrections for s20,W and D20,W values:
