@@ -1,3 +1,13 @@
+## pending updates for next release
+
+### Critical updates
+
+### Security Updates
+ * LIMS web submission forms - numeric fields now validated as numeric
+
+### Performance Updates
+ * Academic cluster submission - reuse connection when submitting multiple jobs
+
 ## 2023-Q4 release
 
 ### Critical updates
