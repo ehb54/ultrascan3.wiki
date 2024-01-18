@@ -6,7 +6,7 @@
  * LIMS web submission forms - numeric fields now validated as numeric
 
 ### Performance Updates
- * Academic cluster submission - reuse connection when submitting multiple jobs
+ * Academic cluster submission - reuse connection when submitting multiple jobs significantly speeds up submission
 
 ## 2023-Q4 release
 
