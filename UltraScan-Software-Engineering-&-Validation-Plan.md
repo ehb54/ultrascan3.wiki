@@ -7,7 +7,7 @@ High priority cases may initially circumvent the procedures, but should at worst
 
 ### Requirements engineering: 
 
-All feature requests are tracked in GitHub issues. Please request access from our team if you wish to submit a feature request. Our process for user-driven feature selection consists of engagement with the user community in collaborative projects, often informing novel algorithm development, development of innovative tools to address problems in biomedical research and through solicited feedback from users. Our participation in relevant conferences further provides opportunities to engage with the user community to obtain their input. 
+All feature requests are tracked in [GitHub issues](https://github.com/ehb54/ultrascan-tickets/issues). Please request access from our team if you wish to submit a feature request. Our process for user-driven feature selection consists of engagement with the user community in collaborative projects, often informing novel algorithm development, development of innovative tools to address problems in biomedical research and through solicited feedback from users. Our participation in relevant conferences further provides opportunities to engage with the user community to obtain their input. 
 
 When prioritizing features, we consider user impact, community feedback, technical feasibility, dependencies, time sensitivity, risk, and scientific need, striving to address all sensible requests as resources allow, within a reasonable timeframe. Progress on and prioritization of open feature requests are assessed through weekly reviews by team leaders.
 
