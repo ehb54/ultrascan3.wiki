@@ -19,7 +19,7 @@ Given a feature request, we begin with clarification to inform the design, often
 
 GitHub repositories are used and development work should be done in our own branch(es) or fork.
 Developers will use GitHub pull requests. Pull requests will be reviewed before committing to the master branch.
-Coding standards are described in https://wiki.aucsolutions.com/ultrascan3/wiki/ProgramStandards.
+Coding standards are described [here](https://github.com/ehb54/ultrascan3/wiki/UltraScan-III-Coding-Standards).
 Coding standards have evolved throughout the life of the project and a variety are currently present in the existing code, developers are expected to utilize the current coding standards when developing new code and to fix previously existing code when modified.
 
 ### Testing & QA: 
