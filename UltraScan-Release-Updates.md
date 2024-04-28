@@ -21,7 +21,11 @@
     9. Sorbitol
     10. Tween-80
     11. Water
-
+ * The Velocity and Utility menus have been re-organized to arrange module links in a more logical fashion and help the user to find related features 
+more easily
+ * UltraScan now includes a new utility that can convert a Beckman-generated tar.gz Optima AUC data archive into openAUC formatted binary files for direct import into the UltraScan LIMS system.
+ * A new spreadsheet utility has been added to facilitate the import of ASCII spreadsheets (.dat, .csv, .txt) into any program consuming ASCII formatted numerical data. The new spreadsheet program in UltraScan can be used to read and write ASCII files and sort columns, delete rows and colums, add headers, and reformat ASCII spreadsheets.
+  
 
 ## 2023-Q4 release
 
