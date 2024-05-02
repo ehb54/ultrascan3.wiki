@@ -1,5 +1,3 @@
-# UltraScan Software Engineering & Validation Plan 
-
 Version 1.2
 
 ## Preamble
