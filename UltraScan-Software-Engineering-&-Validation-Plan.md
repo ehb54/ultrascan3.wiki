@@ -96,13 +96,11 @@ A kanban board will be created to track the progress of work items to completion
 
 Statuses:
 
-
-
 * **Backlog**: Work items that have been identified and are awaiting action
 * **Ready**: Tasks that can be worked on by team members
 * **In Progress**: Tasks currently being worked on
-* **Test**: Work items that are being tested
-* **In Review**: Items that are being reviewed or validated for completeness
+* **Test**: Work items that are being tested according to test plans with recorded results by the assignee
+* **In Review**: Items that are being reviewed, validated for completeness, and tested by stakeholder before release and/or merging
 * **Done**: Work items that are complete
 * **Blocked**: Tasks that cannot be resolved due to dependencies, constraints, or unresolved issues.
 
