@@ -44,8 +44,8 @@ more easily
 
 ### Major Enhancements
  * [PENDING TESTS/ REVIEW !!!!] Integration of the Raw / Simulated data processing uploaded from disk into GMP workflow. 
-   ** At 2. Lab/Rotor tab of the 1. EXPERIMENT stage, a possibility added to choose data origin (Disk, in addition to Optima machine);
-   ** Analyze uploaded data & infer information available for propagating the protocol:
+   * At 2. Lab/Rotor tab of the 1. EXPERIMENT stage, a possibility added to choose data origin (Disk, in addition to Optima machine);
+   * Analyze uploaded data & infer information available for propagating the protocol:
       1. [2. Lab/Rotor tab]  Check for consistency between uploaded form disk data & selected rotor; 
       2. [3. Speeds tab] Rotor Speed, total exp. duration, scan interval, #scans per wavelength;
       3. [4. Cells tab]  Used Cells
@@ -54,7 +54,7 @@ more easily
       6. [7. Ranges tab] Populate wavelength ranges inferred from uploaded RI/RA data (660nm - for IP)
       7. [8. AProfile tab] Generate default analysis profiles for all data triples (editable); 
       8. [9. Sumbit tab] Perform extensive sanity/consistency check for possible changes to the protocol made and the uploaded data; preclude submission if a number of critical protocol parameters are mismatched with those from the uploaded data
-           
+   * After protocol generation & GMP run submission, switch directly to 3. IMPORT stage; depending on data type, do (RI), or do NOT (RA, S, IP) perform reference scan determination and conversion to pseudo-absorbance; For report generation, there are few changes related to displaying data source ("Disk"), and "N/A" for Optima run (there is none)          
     
 
 ## 2023-Q4 release
