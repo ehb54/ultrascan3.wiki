@@ -61,16 +61,17 @@ more easily
       5. [6. Optics tab] Optics type per-channel, depending on the uploaded data-type: RI/RA/S, IP
       6. [7. Ranges tab] Populate wavelength ranges inferred from uploaded RI/RA data (660nm - for IP)
       7. [8. AProfile tab] Generate default analysis profiles for all data triples (editable); 
-      8. [9. Sumbit tab] Perform extensive sanity/consistency check for possible changes to the protocol made and the uploaded data; preclude submission if a number of critical protocol parameters are mismatched with those from the uploaded data
+      8. [9. Sumbit tab] Perform extensive sanity/consistency checks for possible changes to the protocol made and the uploaded data; preclude submission if a number of critical protocol parameters are mismatched with those from the uploaded data
    * After protocol generation & GMP run submission, switch directly to 3. IMPORT stage; depending on data type, do (RI), or do NOT (RA, S, IP) perform reference scan determination and conversion to pseudo-absorbance; For report generation, there are few changes related to displaying data source ("Disk"), and "N/A" for Optima run (there is none)
  * Added CSV export option to common 2D plots, allowing users to redo the plots in their preferred style
- * Added apparent s and D columns to us_predict1 and add the 20,w information to columns which are not apparent
- * Added for advanced users the option to access the advanced options dialog in us_query_rmsd before starting a simulation of a model
+ * Added the ability to save a plot customization as a json file for later reuse with a different dataset
+ * Added apparent s and D columns to us_predict1 and updated the 20,w information, honoring the buffer information
+ * Added the option to access the advanced options dialog in us_query_rmsd before starting a simulation of a model
  * [PENDING] Use 200 simpoints as default for simulations, some programs used different default values
     
 ### Minor Enhancements
  * Added a warning in us_mpi_analysis for experiments with low acceleration
- * The information to required to obtain an ultrascan license were revisited and unneeded information were removed
+ * The information required to obtain an ultrascan license was revisited and personal information (phone number, address) was removed
 
 ## 2023-Q4 release
 
