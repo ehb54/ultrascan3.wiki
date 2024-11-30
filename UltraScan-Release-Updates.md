@@ -50,6 +50,7 @@ more easily
  * Bug fixed in us_fematch: the advanced dialog value for the band forming volume was ignored
  * Bug fixed in us_query_rmsd would crash if the sorting is changed and then a filter is changed
  * Bug fixed for memory allocation error while generating GMP reports for very large datasets
+ * Addressed a bug related to a multi-layered printing of the .pdf for GMP report to accommodate page pagination, which led to large file sizes   
 
 ### Major Enhancements
  * [PENDING TESTS/ REVIEW !!!!] Integration of the Raw / Simulated data processing uploaded from disk into GMP workflow. 
