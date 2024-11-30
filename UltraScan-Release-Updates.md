@@ -68,6 +68,7 @@ more easily
  * Added apparent s and D columns to us_predict1 and updated the 20,w information, honoring the buffer information
  * Added the option to access the advanced options dialog in us_query_rmsd before starting a simulation of a model
  * [PENDING] Use 200 simpoints as default for simulations, some programs used different default values
+ * Audit Trail: enable printing consise report on user interactions & e-Sigs into .pdf file
     
 ### Minor Enhancements
  * Added a warning in us_mpi_analysis for experiments with low acceleration
