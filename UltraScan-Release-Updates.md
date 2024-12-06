@@ -25,6 +25,7 @@
 more easily
  * UltraScan now includes a new utility that can convert a Beckman-generated tar.gz Optima AUC data archive into openAUC formatted binary files for direct import into the UltraScan LIMS system.
  * A new spreadsheet utility has been added to facilitate the import of ASCII spreadsheets (.dat, .csv, .txt) into any program consuming ASCII formatted numerical data. The new spreadsheet program in UltraScan can be used to read and write ASCII files and sort columns, delete rows and columns, add headers, and reformat ASCII spreadsheets.
+ * Added CSV export option to all 2D plots, allowing users to redo the plots in their preferred style. 
   
 ### Bug Fixes
  * Bug fixed which caused program to crash when attempting to manually edit data at 4. EDIT stage of autoflow
@@ -69,7 +70,7 @@ more easily
  * Added the ability to save a plot customization as a json file for later reuse with a different dataset
  * Added apparent s and D columns to us_predict1 and updated the 20,w information, honoring the buffer information
  * Added the option to access the advanced options dialog in us_query_rmsd before starting a simulation of a model
- * [PENDING] Use 200 simpoints as default for simulations, some programs used different default values
+ * Use 200 simpoints as default for simulations, some programs used different default values
  * Audit Trail: enable printing consise report on user interactions & e-Sigs into .pdf file
     
 ### Minor Enhancements
