@@ -54,7 +54,7 @@ more easily
  * Addressed a bug related to a multi-layered printing of the .pdf for GMP report to accommodate page pagination, which led to large file sizes   
 
 ### Major Enhancements
- * [PENDING TESTS/ REVIEW !!!!] Integration of the Raw / Simulated data processing uploaded from disk into GMP workflow. 
+ * Integration of the Raw / Simulated data processing uploaded from disk into GMP workflow. 
    * At 2. Lab/Rotor tab of the 1. EXPERIMENT stage, an option added to choose data origin (Disk, in addition to Optima machine);
    * Analyze uploaded data & infer information available for propagating the protocol:
       1. [2. Lab/Rotor tab]  Check for consistency between uploaded form disk data & selected rotor; 
@@ -76,6 +76,7 @@ more easily
 ### Minor Enhancements
  * Added a warning in us_mpi_analysis for experiments with low acceleration
  * The information required to obtain an ultrascan license was revisited and personal information (phone number, address) was removed
+ * Added a check for a valid timestate file at the end of the LIVE_UPDATE stage in the GMP program; if not valid, inform user on failing GMP requirements due to RPM didn't started from 0, and abort the run
 
 ## 2023-Q4 release
 
