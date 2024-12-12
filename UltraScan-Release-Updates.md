@@ -73,6 +73,7 @@ more easily
  * Added the option to access the advanced options dialog in us_query_rmsd before starting a simulation of a model
  * Use 200 simpoints as default for simulations, some programs used different default values
  * Audit Trail: enable printing consise report on user interactions & e-Sigs into .pdf file
+ * us_spectrum: Import all columns of base profiles and list them by their headers. Show the filename the profile comes from by hovering over the item. Store the target, all bases, residuals, and fitted curve in a CSV file. Store the details of the fitting in a DAT file.
     
 ### Minor Enhancements
  * Added a warning in us_mpi_analysis for experiments with low acceleration
