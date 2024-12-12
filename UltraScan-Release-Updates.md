@@ -74,7 +74,8 @@ more easily
  * Use 200 simpoints as default for simulations, some programs used different default values
  * Audit Trail: enable printing consise report on user interactions & e-Sigs into .pdf file
  * us_spectrum: Import all columns of base profiles and list them by their headers. Show the filename the profile comes from by hovering over the item. Store the target, all bases, residuals, and fitted curve in a CSV file. Store the details of the fitting in a DAT file.
- * us_mpi_analysis replaced system tar program with its built-in US_Archive class to handle compressed files.  
+ * us_mpi_analysis replaced system tar program with its built-in US_Archive class to handle compressed files.
+ * A new feature has been added to the profile normalization program in the ABDE analysis, allowing users to normalize pseudo-absorbance either by the position of the maximum peak or by the radial position selected by the user.
     
 ### Minor Enhancements
  * Added a warning in us_mpi_analysis for experiments with low acceleration
