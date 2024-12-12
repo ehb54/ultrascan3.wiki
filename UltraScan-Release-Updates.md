@@ -80,6 +80,7 @@ more easily
  * Added a warning in us_mpi_analysis for experiments with low acceleration
  * The information required to obtain an ultrascan license was revisited and personal information (phone number, address) was removed
  * Added a check for a valid timestate file at the end of the LIVE_UPDATE stage in the GMP program; if not valid, inform user on failing GMP requirements due to RPM didn't started from 0, and abort the run
+ * A new item named 'Others' has been added to the category section of the supporting files in the LIMS, allowing you to upload documents without labeling them as Solution, Buffer, or Analyte.
 
 ## 2023-Q4 release
 
