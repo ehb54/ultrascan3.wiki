@@ -25,7 +25,8 @@
 more easily
  * UltraScan now includes a new utility that can convert a Beckman-generated tar.gz Optima AUC data archive into openAUC formatted binary files for direct import into the UltraScan LIMS system.
  * A new spreadsheet utility has been added to facilitate the import of ASCII spreadsheets (.dat, .csv, .txt) into any program consuming ASCII formatted numerical data. The new spreadsheet program in UltraScan can be used to read and write ASCII files and sort columns, delete rows and columns, add headers, and reformat ASCII spreadsheets.
- * Added CSV export option to all 2D plots, allowing users to redo the plots in their preferred style. 
+ * Added CSV export option to all 2D plots, allowing users to redo the plots in their preferred style.
+ * Ultrascan now includes built-in support for multiple compression formats powered by libarchive, simplifying compressed file management. This feature enables seamless handling of formats like ZIP, TAR, GZIP, and BZIP2, offering fast and reliable performance.
   
 ### Bug Fixes
  * Bug fixed which caused program to crash when attempting to manually edit data at 4. EDIT stage of autoflow
