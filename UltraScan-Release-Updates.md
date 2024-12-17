@@ -16,7 +16,7 @@
    * Enables properly configured LDAP/AD or other PAM-compatible authentication mechanisms to be used.
    * Provides management control of user logins via LIMS and the GUI. 
    * When PAM authentication is enabled, low-level user database transaction audit reports can be configured.
-   * Isolated user management roles from data roles in LIMS.
+   * Isolated user management roles from data roles in LIMS. A new user level ("0") has been added to handle all user management from the LIMS. More information on user levels [can be found here](https://www.ultrascan3.aucsolutions.com/faq-lims.php#userlevel).
  * Addition of new buffer components to the UltraScan buffer tables which are commonly used in pharmaceutical formulations. The availability of these components allows more accurate density and viscosity corrections for s20,W and D20,W values:
     1. DTT 
     2. HEPES 
@@ -35,6 +35,7 @@ more easily
  * A new spreadsheet utility has been added to facilitate the import of ASCII spreadsheets (.dat, .csv, .txt) into any program consuming ASCII formatted numerical data. The new spreadsheet program in UltraScan can be used to read and write ASCII files and sort columns, delete rows and columns, add headers, and reformat ASCII spreadsheets.
  * Added CSV export option to all 2D plots, allowing users to redo the plots in their preferred style.
  * Ultrascan now includes built-in US_Archive class to manage multiple compression formats powered by libarchive. This feature enables seamless handling of formats like ZIP, TAR, GZIP, and BZIP2, offering fast and reliable performance.
+
   
 ### Bug Fixes
  * Bug fixed which caused program to crash when attempting to manually edit data at 4. EDIT stage of autoflow
