@@ -15,6 +15,8 @@
  * Support for PAM authentication
    * Enables properly configured LDAP/AD or other PAM-compatible authentication mechanisms to be used.
    * Provides management control of user logins via LIMS and the GUI. 
+   * When PAM authentication is enabled, low-level user database transaction audit reports can be configured.
+   * Isolated user management roles from data roles in LIMS
  * Addition of new buffer components to the UltraScan buffer tables which are commonly used in pharmaceutical formulations. The availability of these components allows more accurate density and viscosity corrections for s20,W and D20,W values:
     1. DTT 
     2. HEPES 
