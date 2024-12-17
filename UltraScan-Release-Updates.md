@@ -1,14 +1,20 @@
-## pending updates for next release
+## 2024-Q4 Release
 
 ### Critical updates
 
 ### Security Updates
  * LIMS web submission forms - numeric fields now validated as numeric
+ * Operating system update for latest patches
+    * Operating system upgrade to RedHat 8.10 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.10_release_notes/index)
+    * Oracle Linux 8.10 [release notes](https://docs.oracle.com/en/operating-systems/oracle-linux/8/relnotes8.10/)
 
 ### Performance Updates
  * Academic cluster submission - reuse connection when submitting multiple jobs significantly speeds up submission
 
 ### New features
+ * Support for PAM authentication
+   * Enables properly configured LDAP/AD or other PAM-compatible authentication mechanisms to be used.
+   * Provides management control of user logins via LIMS and the GUI. 
  * Addition of new buffer components to the UltraScan buffer tables which are commonly used in pharmaceutical formulations. The availability of these components allows more accurate density and viscosity corrections for s20,W and D20,W values:
     1. DTT 
     2. HEPES 
