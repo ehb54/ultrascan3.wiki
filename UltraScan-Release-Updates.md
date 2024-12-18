@@ -35,6 +35,7 @@ more easily
  * A new spreadsheet utility has been added to facilitate the import of ASCII spreadsheets (.dat, .csv, .txt) into any program consuming ASCII formatted numerical data. The new spreadsheet program in UltraScan can be used to read and write ASCII files and sort columns, delete rows and columns, add headers, and reformat ASCII spreadsheets.
  * Added CSV export option to all 2D plots, allowing users to redo the plots in their preferred style.
  * Ultrascan now includes built-in US_Archive class to manage multiple compression formats powered by libarchive. This feature enables seamless handling of formats like ZIP, TAR, GZIP, and BZIP2, offering fast and reliable performance.
+ * The UltraScan Solution Modeler (US-SOMO) includes multiple enhancements summarized [here](https://somo.aucsolutions.com/). 
 
   
 ### Bug Fixes
