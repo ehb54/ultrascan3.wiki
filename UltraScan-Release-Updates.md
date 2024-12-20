@@ -35,7 +35,8 @@ more easily
  * A new spreadsheet utility has been added to facilitate the import of ASCII spreadsheets (.dat, .csv, .txt) into any program consuming ASCII formatted numerical data. The new spreadsheet program in UltraScan can be used to read and write ASCII files and sort columns, delete rows and columns, add headers, and reformat ASCII spreadsheets.
  * Added CSV export option to all 2D plots, allowing users to redo the plots in their preferred style.
  * Ultrascan now includes built-in US_Archive class to manage multiple compression formats powered by libarchive. This feature enables seamless handling of formats like ZIP, TAR, GZIP, and BZIP2, offering fast and reliable performance.
- * The UltraScan Solution Modeler (US-SOMO) includes multiple enhancements summarized [here](https://somo.aucsolutions.com/). 
+ * The UltraScan Solution Modeler (US-SOMO) includes multiple enhancements summarized [here](https://somo.aucsolutions.com/).
+ * The Pseudo-Absorbance program now delivers new features, including: loading multiple runs altogether, loading multiple reference files in CSV format, and allowing users to select any channels and reference scans to compute the absorbance profile.
 
   
 ### Bug Fixes
@@ -63,6 +64,7 @@ more easily
  * Bug fixed in us_query_rmsd would crash if the sorting is changed and then a filter is changed
  * Bug fixed for memory allocation error while generating GMP reports for very large datasets
  * Addressed a bug related to a multi-layered printing of the .pdf for GMP report to accommodate page pagination, which led to large file sizes
+ * Bug fixed with loading multi-speed Beckman tar.gz file
 
 ### Major Enhancements
  * Integration of the Raw / Simulated data processing uploaded from disk into GMP workflow. 
@@ -86,6 +88,7 @@ more easily
  * us_spectrum: Import all columns of base profiles and list them by their headers. Show the filename the profile comes from by hovering over the item. Store the target, all bases, residuals, and fitted curve in a CSV file. Store the details of the fitting in a DAT file.
  * us_mpi_analysis replaced system tar program with its built-in US_Archive class to handle compressed files.
  * A new feature has been added to the profile normalization program in the ABDE analysis, allowing users to normalize pseudo-absorbance either by the position of the maximum peak or by the radial position selected by the user.
+ * The Convert Optima Data (Beckman TAR.GZ) program now supports parsing multi-speed files and stores all speeds and run types in separate directories.
     
 ### Minor Enhancements
  * Added a warning in us_mpi_analysis for experiments with low acceleration
