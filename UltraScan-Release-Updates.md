@@ -11,7 +11,7 @@
 
 ### Bug Fixes
 * **GUI**: us_astfem_sim produced faulty timestates, because of calculations errors [#175](https://github.com/ehb54/ultrascan3/pull/175)
-* **GUI/MPI**: the calculation of the acceleration speed based on speedsteps/timestates was reworked to improve the accuracy as part of [#175](https://github.com/ehb54/ultrascan3/pull/175). The new calculation is documented in [doc/calc_timestate_documentation.pdf](https://github.com/ehb54/ultrascan3/blob/c233d74dcd0744e41d861f7071eab64d08919d86/doc/calc_timestate_documentation.pdf).
+* **GUI/MPI/GMP**: the calculation of the acceleration speed based on speedsteps/timestates was reworked to improve the accuracy as part of [#175](https://github.com/ehb54/ultrascan3/pull/175). The new calculation is documented in [doc/calc_timestate_documentation.pdf](https://github.com/ehb54/ultrascan3/blob/c233d74dcd0744e41d861f7071eab64d08919d86/doc/calc_timestate_documentation.pdf).
 * **GUI**: Loading a simulation parameter file without at least one speed step would corrupt the `US_SimulationParameters` object, causing freezes or crashes. The speed steps prior the loading from file will be restored now as it is was already implemented for other information [#189](https://github.com/ehb54/ultrascan3/pull/189)
 * **DB**: A bug in the database was fixed, which could lead to a buffer containing the same buffer component multiple times, a solution containing the same analyte multiple times, an experiment could be linked to multiple protocols. [#16](https://github.com/ehb54/us3_sql/pull/16)
 
@@ -22,7 +22,7 @@
 
 ### Deletions
 * **GUI**: The code of `programs/us_mwl_db_query`, which was a duplicate of `programs/us_mwlr_viewer` was deleted [#180](https://github.com/ehb54/ultrascan3/pull/180)
-* **GUI**: The code of `programs/us_esigner_gmp_aux`, which was obsolete, was removed. [#182](https://github.com/ehb54/ultrascan3/pull/182)
+* **GUI/GMP**: The code of `programs/us_esigner_gmp_aux`, which was obsolete, was removed. [#182](https://github.com/ehb54/ultrascan3/pull/182)
 
 
 ## 2024-Q4 Release
