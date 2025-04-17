@@ -14,7 +14,7 @@
 * **GUI/MPI/GMP**: the calculation of the acceleration speed based on speedsteps/timestates was reworked to improve the accuracy as part of [#175](https://github.com/ehb54/ultrascan3/pull/175). The new calculation is documented in [doc/calc_timestate_documentation.pdf](https://github.com/ehb54/ultrascan3/blob/c233d74dcd0744e41d861f7071eab64d08919d86/doc/calc_timestate_documentation.pdf).
 * **GUI**: Loading a simulation parameter file without at least one speed step would corrupt the `US_SimulationParameters` object, causing freezes or crashes. The speed steps prior the loading from file will be restored now as it is was already implemented for other information [#189](https://github.com/ehb54/ultrascan3/pull/189)
 * **DB**: A bug in the database was fixed, which could lead to a buffer containing the same buffer component multiple times, a solution containing the same analyte multiple times, an experiment could be linked to multiple protocols. [#16](https://github.com/ehb54/us3_sql/pull/16)
-
+* **LIMS**: A bug caused problems when navigating back to the reports or runID info page. [#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
 ### Performance Updates
 
 ### Enhancements
