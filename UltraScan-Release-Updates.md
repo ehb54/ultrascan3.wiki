@@ -4,6 +4,10 @@
  * In buffer management, clicking on a buffer or looking at buffer details does not list the components. This was an error introduced when the buffer tables were upgraded. A facility to restore this read-only information was created [[#12](https://github.com/ehb54/us3lims_dbutils/pull/12)] and will be run during the upgrade.
 
 ### Security Updates
+ * Operating system update for latest patches
+    * Operating system upgrade to RedHat 8.10 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.10_release_notes/index)
+    * Oracle Linux 8.10 [release notes](https://docs.oracle.com/en/operating-systems/oracle-linux/8/relnotes8.10/)
+ * **LIMS**: Updates to further prevent SQL injection [[#26](https://github.com/ehb54/us3lims_dbinst/pull/26),[#27](https://github.com/ehb54/us3lims_dbinst/pull/27)]
 
 ### New Features
 * **GUI**: us_astfem_sim has now a command line interface to allow headless usage of the program [#175](https://github.com/ehb54/ultrascan3/pull/175)
