@@ -1,6 +1,7 @@
 ## 2025-Q1 Release
 
 ### Critical Updates
+ * In buffer management, clicking on a buffer or looking at buffer details does not list the components. This was an error introduced when the buffer tables were upgraded. A facility to restore this read-only information was created [[#12](https://github.com/ehb54/us3lims_dbutils/pull/12)] and will be run during the upgrade.
 
 ### Security Updates
 
@@ -10,12 +11,15 @@
 * **GUI**: Unit tests for code in us_simparams related to the writing to disk and reading from disk were added [#189](https://github.com/ehb54/ultrascan3/pull/189)
 
 ### Bug Fixes
+* **GMP**: GMP signature comments containing a single quote would create an email flood for signers. Fixed in [[#17](https://github.com/ehb54/us3lims_gridctl/pull/17)] 
 * **GUI**: us_astfem_sim produced faulty timestates, because of calculations errors [#175](https://github.com/ehb54/ultrascan3/pull/175)
 * **GUI/MPI/GMP**: the calculation of the acceleration speed based on speedsteps/timestates was reworked to improve the accuracy as part of [#175](https://github.com/ehb54/ultrascan3/pull/175). The new calculation is documented in [doc/calc_timestate_documentation.pdf](https://github.com/ehb54/ultrascan3/blob/c233d74dcd0744e41d861f7071eab64d08919d86/doc/calc_timestate_documentation.pdf).
 * **GUI**: Loading a simulation parameter file without at least one speed step would corrupt the `US_SimulationParameters` object, causing freezes or crashes. The speed steps prior the loading from file will be restored now as it is was already implemented for other information [#189](https://github.com/ehb54/ultrascan3/pull/189)
 * **DB**: A bug in the database was fixed, which could lead to a buffer containing the same buffer component multiple times, a solution containing the same analyte multiple times, an experiment could be linked to multiple protocols. [#16](https://github.com/ehb54/us3_sql/pull/16)
 * **LIMS**: A bug caused problems when navigating back to the reports or runID info page. [#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
+
 ### Performance Updates
+* **LIMS**: Retrieving RSS feeds from TACC User News can slow down LIMS job submission when the RSS endpoint is not available (typically in an isolated network). This has been addressed in [[#40](https://github.com/ehb54/us3lims_dbinst/pull/40)] 
 
 ### Enhancements
 * **GUI**: The setup of a database connection was improved by striping whitespace, line break characters etc. from the user input, avoiding connection test failures caused by those [#181](https://github.com/ehb54/ultrascan3/pull/181)
