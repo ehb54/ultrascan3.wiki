@@ -1,36 +1,36 @@
 ## 2025-Q1 Release
 
 ### Critical Updates
- * In buffer management, clicking on a buffer or looking at buffer details does not list the components. This was an error introduced when the buffer tables were upgraded. A facility to restore this read-only information was created [[#12](https://github.com/ehb54/us3lims_dbutils/pull/12)] and will be run during the upgrade.
+ * In buffer management, clicking on a buffer or looking at buffer details does not list the components. This was an error introduced when the buffer tables were upgraded. A facility to restore this read-only information was created [[DBINST#12](https://github.com/ehb54/us3lims_dbutils/pull/12)] and will be run during the upgrade.
 
 ### Security Updates
  * Operating system update for latest patches
     * Operating system upgrade to RedHat 8.10 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.10_release_notes/index)
     * Oracle Linux 8.10 [release notes](https://docs.oracle.com/en/operating-systems/oracle-linux/8/relnotes8.10/)
- * **LIMS**: Updates to further prevent SQL injection [[#26](https://github.com/ehb54/us3lims_dbinst/pull/26),[#27](https://github.com/ehb54/us3lims_dbinst/pull/27)]
+ * **LIMS**: Updates to further prevent SQL injection [[DBINST#26](https://github.com/ehb54/us3lims_dbinst/pull/26),[DBINST#27](https://github.com/ehb54/us3lims_dbinst/pull/27)]
 
 ### New Features
-* **GUI**: us_astfem_sim has now a command line interface to allow headless usage of the program [#175](https://github.com/ehb54/ultrascan3/pull/175)
-* **GUI/LIMS**: The database connection information can now be copied by a simple button click from the lims portal [#39](https://github.com/ehb54/us3lims_dbinst/pull/39) and pasted into the database connection dialog by click the `paste` button [#181](https://github.com/ehb54/ultrascan3/pull/181)
-* **GUI**: Unit tests for code in us_simparams related to the writing to disk and reading from disk were added [#189](https://github.com/ehb54/ultrascan3/pull/189)
+* **GUI**: us_astfem_sim has now a command line interface to allow headless usage of the program [US3#175](https://github.com/ehb54/ultrascan3/pull/175)
+* **GUI/LIMS**: The database connection information can now be copied by a simple button click from the lims portal [DBINST#39](https://github.com/ehb54/us3lims_dbinst/pull/39) and pasted into the database connection dialog by click the `paste` button [US3#181](https://github.com/ehb54/ultrascan3/pull/181)
+* **GUI**: Unit tests for code in us_simparams related to the writing to disk and reading from disk were added [US3#189](https://github.com/ehb54/ultrascan3/pull/189)
 
 ### Bug Fixes
-* **GMP**: GMP signature comments containing a single quote would create an email flood for signers. Fixed in [[#17](https://github.com/ehb54/us3lims_gridctl/pull/17)] 
-* **GUI**: us_astfem_sim produced faulty timestates, because of calculations errors [#175](https://github.com/ehb54/ultrascan3/pull/175)
-* **GUI/MPI/GMP**: the calculation of the acceleration speed based on speedsteps/timestates was reworked to improve the accuracy as part of [#175](https://github.com/ehb54/ultrascan3/pull/175). The new calculation is documented in [doc/calc_timestate_documentation.pdf](https://github.com/ehb54/ultrascan3/blob/c233d74dcd0744e41d861f7071eab64d08919d86/doc/calc_timestate_documentation.pdf).
-* **GUI**: Loading a simulation parameter file without at least one speed step would corrupt the `US_SimulationParameters` object, causing freezes or crashes. The speed steps prior the loading from file will be restored now as it is was already implemented for other information [#189](https://github.com/ehb54/ultrascan3/pull/189)
-* **DB**: A bug in the database was fixed, which could lead to a buffer containing the same buffer component multiple times, a solution containing the same analyte multiple times, an experiment could be linked to multiple protocols. [#16](https://github.com/ehb54/us3_sql/pull/16)
-* **LIMS**: A bug caused problems when navigating back to the reports or runID info page. [#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
+* **GMP**: GMP signature comments containing a single quote would create an email flood for signers. Fixed in [[GRID#17](https://github.com/ehb54/us3lims_gridctl/pull/17)] 
+* **GUI**: us_astfem_sim produced faulty timestates, because of calculations errors [US3#175](https://github.com/ehb54/ultrascan3/pull/175)
+* **GUI/MPI/GMP**: the calculation of the acceleration speed based on speedsteps/timestates was reworked to improve the accuracy as part of [US3#175](https://github.com/ehb54/ultrascan3/pull/175). The new calculation is documented in [doc/calc_timestate_documentation.pdf](https://github.com/ehb54/ultrascan3/blob/c233d74dcd0744e41d861f7071eab64d08919d86/doc/calc_timestate_documentation.pdf).
+* **GUI**: Loading a simulation parameter file without at least one speed step would corrupt the `US_SimulationParameters` object, causing freezes or crashes. The speed steps prior the loading from file will be restored now as it is was already implemented for other information [US3#189](https://github.com/ehb54/ultrascan3/pull/189)
+* **DB**: A bug in the database was fixed, which could lead to a buffer containing the same buffer component multiple times, a solution containing the same analyte multiple times, an experiment could be linked to multiple protocols. [SQL#16](https://github.com/ehb54/us3_sql/pull/16)
+* **LIMS**: A bug caused problems when navigating back to the reports or runID info page. [DBINST#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
 
 ### Performance Updates
-* **LIMS**: Retrieving RSS feeds from TACC User News can slow down LIMS job submission when the RSS endpoint is not available (typically in an isolated network). This has been addressed in [[#40](https://github.com/ehb54/us3lims_dbinst/pull/40)] 
+* **LIMS**: Retrieving RSS feeds from TACC User News can slow down LIMS job submission when the RSS endpoint is not available (typically in an isolated network). This has been addressed in [[DBINST#40](https://github.com/ehb54/us3lims_dbinst/pull/40)] 
 
 ### Enhancements
-* **GUI**: The setup of a database connection was improved by striping whitespace, line break characters etc. from the user input, avoiding connection test failures caused by those [#181](https://github.com/ehb54/ultrascan3/pull/181)
+* **GUI**: The setup of a database connection was improved by striping whitespace, line break characters etc. from the user input, avoiding connection test failures caused by those [US3#181](https://github.com/ehb54/ultrascan3/pull/181)
 
 ### Deletions
-* **GUI**: The code of `programs/us_mwl_db_query`, which was a duplicate of `programs/us_mwlr_viewer` was deleted [#180](https://github.com/ehb54/ultrascan3/pull/180)
-* **GUI/GMP**: The code of `programs/us_esigner_gmp_aux`, which was obsolete, was removed. [#182](https://github.com/ehb54/ultrascan3/pull/182)
+* **GUI**: The code of `programs/us_mwl_db_query`, which was a duplicate of `programs/us_mwlr_viewer` was deleted [US3#180](https://github.com/ehb54/ultrascan3/pull/180)
+* **GUI/GMP**: The code of `programs/us_esigner_gmp_aux`, which was obsolete, was removed. [US3#182](https://github.com/ehb54/ultrascan3/pull/182)
 
 
 ## 2024-Q4 Release
