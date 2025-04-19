@@ -15,6 +15,8 @@
 * **GUI**: Unit tests for code in us_simparams related to the writing to disk and reading from disk were added [US3#189](https://github.com/ehb54/ultrascan3/pull/189)
 
 ### Bug Fixes
+
+* **GMP**: GMP Run Manager: button 'Delete Record' renamed into 'Remove from the List' as this may have caused confusion on the deletion of the actual raw data, edit profiles, etc. Fixed in [US3#206] https://github.com/ehb54/ultrascan3/pull/206
 * **GMP**: GMP signature comments containing a single quote would create an email flood for signers. Fixed in [[GRID#17](https://github.com/ehb54/us3lims_gridctl/pull/17)] 
 * **GUI**: us_astfem_sim produced faulty timestates, because of calculations errors [US3#175](https://github.com/ehb54/ultrascan3/pull/175)
 * **GUI/MPI/GMP**: the calculation of the acceleration speed based on speedsteps/timestates was reworked to improve the accuracy as part of [US3#175](https://github.com/ehb54/ultrascan3/pull/175). The new calculation is documented in [doc/calc_timestate_documentation.pdf](https://github.com/ehb54/ultrascan3/blob/c233d74dcd0744e41d861f7071eab64d08919d86/doc/calc_timestate_documentation.pdf).
