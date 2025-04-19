@@ -15,7 +15,7 @@
 * **GUI**: Unit tests for code in us_simparams related to the writing to disk and reading from disk were added [US3#189](https://github.com/ehb54/ultrascan3/pull/189)
 * **GUI** and * **GMP**: remove the option for dot plots in us_fematch, and in GMP reports, also get rid of histogram plots in addition to dot plots, because there are combined distribution plots already that have the same information in them. Fixed in [US3#193](https://github.com/ehb54/ultrascan3/pull/193)
 * **GMP**: Display solutions' comments for each channel next to the solution names, to facilitate comments editing. implemented in [US3#190](https://github.com/ehb54/ultrascan3/pull/190)
-* **GMP**: Added possibility of refreshing and inferring the actual status of the Optima run in the LIVE_UPDATE stage (i.e. "Running", "Comleted", "N/A"). Implemented in [US3#183](https://github.com/ehb54/ultrascan3/pull/183)
+* **GMP**: Added possibility of refreshing and inferring the actual status of the Optima run in the LIVE_UPDATE stage (i.e. "Running", "Completed", "N/A"). Implemented in [US3#183](https://github.com/ehb54/ultrascan3/pull/183)
 * **GMP**: Capture the error when one of the instrument optics fails for combined RI+IP protocols. Implemented in [US3#174](https://github.com/ehb54/ultrascan3/pull/174) and [SQL#15](https://github.com/ehb54/us3_sql/pull/15)
 
 
