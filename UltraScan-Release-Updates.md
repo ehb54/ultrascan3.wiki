@@ -13,9 +13,12 @@
 * **GUI**: us_astfem_sim has now a command line interface to allow headless usage of the program [US3#175](https://github.com/ehb54/ultrascan3/pull/175)
 * **GUI/LIMS**: The database connection information can now be copied by a simple button click from the lims portal [DBINST#39](https://github.com/ehb54/us3lims_dbinst/pull/39) and pasted into the database connection dialog by click the `paste` button [US3#181](https://github.com/ehb54/ultrascan3/pull/181)
 * **GUI**: Unit tests for code in us_simparams related to the writing to disk and reading from disk were added [US3#189](https://github.com/ehb54/ultrascan3/pull/189)
+* **GUI** and * **GMP**: remove the option for dot plots in us_fematch, and in GMP reports, also get rid of histogram plots in addition to dot plots, because there are combined distribution plots already that have the same information in them. Fixed in [US3#193](https://github.com/ehb54/ultrascan3/pull/193)
+* **GMP**: Display solutions' comments for each channel next to the solution names, to facilitate comments editing. implemented in [US3#190](https://github.com/ehb54/ultrascan3/pull/190)
 
-### Bug Fixes
-
+### Bugs
+* **GMP**: Misspelling in audit report, fixed in [US3#192](https://github.com/ehb54/ultrascan3/pull/192)
+* **GMP**: Issue fixed as to the various GMP report plots having titles and/or axis labels cut off , and the images may be improperly scaled with wrong aspect ratio; in addition, new options for presentation of s-value ranges for combined plot distributions have been introduced, be it auto-scaled range based on the largest s-range as inferred form the models, or user-specified s-range in the global settings for combined plots in the analysis profile. Implemented in [US3#194](https://github.com/ehb54/ultrascan3/pull/194) 
 * **GMP**: GMP Run Manager: button 'Delete Record' renamed into 'Remove from the List' as this may have caused confusion on the deletion of the actual raw data, edit profiles, etc. Fixed in [US3#206](https://github.com/ehb54/ultrascan3/pull/206)
 * **GMP**: GMP signature comments containing a single quote would create an email flood for signers. Fixed in [[GRID#17](https://github.com/ehb54/us3lims_gridctl/pull/17)] 
 * **GUI**: us_astfem_sim produced faulty timestates, because of calculations errors [US3#175](https://github.com/ehb54/ultrascan3/pull/175)
