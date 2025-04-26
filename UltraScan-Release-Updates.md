@@ -17,6 +17,7 @@
 * **GMP**: Display solutions' comments for each channel next to the solution names, to facilitate comments editing. implemented in [US3#190](https://github.com/ehb54/ultrascan3/pull/190)
 * **GMP**: Added possibility of refreshing and inferring the actual status of the Optima run in the LIVE_UPDATE stage (i.e. "Running", "Completed", "N/A"). Implemented in [US3#183](https://github.com/ehb54/ultrascan3/pull/183)
 * **GMP**: Capture the error when one of the instrument optics fails for combined RI+IP protocols. Implemented in [US3#174](https://github.com/ehb54/ultrascan3/pull/174) and [SQL#15](https://github.com/ehb54/us3_sql/pull/15)
+* **GUI**: Major improvement in the Custom Grid Editor that provides a user-friendly GUI to set up a grid used in data modeling. This include an easy way to edit/delete partial grids, set up different methods to define partial grids, inspect all hydrodynamic parameters of grid points, and compare s and D of real space with 20 degrees water standard by either loading a buffer from database or setting it manually.[US3#178](https://github.com/ehb54/ultrascan3/pull/178)
 
 
 ### Bugs
