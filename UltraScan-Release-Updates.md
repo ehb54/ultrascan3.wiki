@@ -33,6 +33,7 @@
 * **GUI**: Bug related to incomplete categorizing different experiment types based on speed profile and scan replicates in a Beckman tar.gz file is addressed in [US3#166](https://github.com/ehb54/ultrascan3/pull/166) and [US3#204](https://github.com/ehb54/ultrascan3/pull/204).
 * **GUI/MPI**: Bug causing RMSD differences between Finite Element Model Viewer and fitting programs (desktop/mpi) when the experiment is at a temperatures other than 20 degrees is fixed.[US3/MPI#177](https://github.com/ehb54/ultrascan3/pull/177)
 * **GUI/MPI**: Reported RMSD of Monte Carlo simulations on Finite Element Model Viewer disagrees with MPI backend and GUI fitting program. Bug is fixed by reporting the RMSD of the combined model.[MPI#197](https://github.com/ehb54/ultrascan3/pull/197), [US3#200](https://github.com/ehb54/ultrascan3/pull/200)
+* **GUI**: Number of scans could differ when the experiment is not completely finished which causes issues with importing and editing the data. This bug is fixed by truncating scans in mismatched triples and hint the user about it.[US3#176](https://github.com/ehb54/ultrascan3/pull/176) 
 
 ### Performance Updates
 * **LIMS**: Retrieving RSS feeds from TACC User News can slow down LIMS job submission when the RSS endpoint is not available (typically in an isolated network). This has been addressed in [[DBINST#40](https://github.com/ehb54/us3lims_dbinst/pull/40)] 
