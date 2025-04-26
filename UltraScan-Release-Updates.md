@@ -30,7 +30,9 @@
 * **GUI**: Loading a simulation parameter file without at least one speed step would corrupt the `US_SimulationParameters` object, causing freezes or crashes. The speed steps prior the loading from file will be restored now as it is was already implemented for other information [US3#189](https://github.com/ehb54/ultrascan3/pull/189)
 * **DB**: A bug in the database was fixed, which could lead to a buffer containing the same buffer component multiple times, a solution containing the same analyte multiple times, an experiment could be linked to multiple protocols. [SQL#16](https://github.com/ehb54/us3_sql/pull/16)
 * **LIMS**: A bug caused problems when navigating back to the reports or runID info page. [DBINST#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
-* **GUI**: Bug related to incomplete categorizing different experiment types based on speed profile and scan replicates in a Beckman tar.gz file is addressed in [US3#166](https://github.com/ehb54/ultrascan3/pull/166) and [US3#204](https://github.com/ehb54/ultrascan3/pull/204). 
+* **GUI**: Bug related to incomplete categorizing different experiment types based on speed profile and scan replicates in a Beckman tar.gz file is addressed in [US3#166](https://github.com/ehb54/ultrascan3/pull/166) and [US3#204](https://github.com/ehb54/ultrascan3/pull/204).
+* **GUI/MPI**: Bug causing RMSD differences between Finite Element Model Viewer and fitting programs (desktop/mpi) when the experiment is at a temperatures other than 20 degrees is fixed.[US3/MPI#177](https://github.com/ehb54/ultrascan3/pull/177)
+* **GUI?MPI**: Reported RMSD of Monte Carlo simulations on Finite Element Model Viewer disagrees with MPI backend and GUI fitting program. Bug is fixed by reporting the RMSD of the combined model.[MPI#197](https://github.com/ehb54/ultrascan3/pull/197), [US3#200](https://github.com/ehb54/ultrascan3/pull/200)
 
 ### Performance Updates
 * **LIMS**: Retrieving RSS feeds from TACC User News can slow down LIMS job submission when the RSS endpoint is not available (typically in an isolated network). This has been addressed in [[DBINST#40](https://github.com/ehb54/us3lims_dbinst/pull/40)] 
