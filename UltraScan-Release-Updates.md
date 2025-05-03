@@ -5,8 +5,10 @@
 ### Security Updates
 
 ### New Features
+ **GMP**: Report weight average values for s, f/f0, MW, and D for each integration range reported in the GMP report. Implemented in (https://github.com/ehb54/ultrascan3/pull/212)
 
 ### Bugs fixed
+
 
 ## 2025-Q1 Release
 
