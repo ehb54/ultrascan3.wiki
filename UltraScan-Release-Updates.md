@@ -1,3 +1,13 @@
+## TBD Next Release
+
+### Critical Updates
+
+### Security Updates
+
+### New Features
+
+### Bugs fixed
+
 ## 2025-Q1 Release
 
 ### Critical Updates
@@ -20,7 +30,7 @@
 * **GUI**: Major improvement in the Custom Grid Editor program that provides a user-friendly GUI to set up grid used in data modeling. This include an easy way to edit/delete partial grids, set up different methods to define the partial grids, inspect all hydrodynamic parameters of the grid points, and compare s and D of real space with 20 degrees water standard by either loading a buffer from database or setting it up manually.[US3#178](https://github.com/ehb54/ultrascan3/pull/178)
 
 
-### Bugs
+### Bugs Fixed
 * **GMP**: Bug fixed related to improper passage of the s-ranges for individual combined C(s) distributions generated for PSCA models; caused crash during GMP report generation whenever PCSA model processed; Fixed in [US3#184](https://github.com/ehb54/ultrascan3/pull/184)   
 * **GMP**: Misspelling in audit report, fixed in [US3#192](https://github.com/ehb54/ultrascan3/pull/192)
 * **GMP**: Issue fixed as to the various GMP report plots having titles and/or axis labels cut off , and the images may be improperly scaled with wrong aspect ratio; in addition, new options for presentation of s-value ranges for combined plot distributions have been introduced, be it auto-scaled range based on the largest s-range as inferred from the models, or user-specified s-range in the global settings for combined plots in the analysis profile. Implemented in [US3#194](https://github.com/ehb54/ultrascan3/pull/194) 
