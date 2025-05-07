@@ -8,7 +8,7 @@
  **GMP**: Report weight average values for s, f/f0, MW, and D for each integration range reported in the GMP report. Implemented in (https://github.com/ehb54/ultrascan3/pull/212)
 
 ### Bugs fixed
- **Finite Element Simulations**: Fixed memory allocation issue when simulating experimental data in the ASTFEM Simulator GUI [US3#216]. Described in (https://github.com/ehb54/ultrascan-tickets/issues/480)
+ **Finite Element Simulations**: Fixed memory allocation issue when simulating experimental data in the ASTFEM Simulator GUI [US3#216](https://github.com/ehb54/us3lims_dbinst/pull/216). Described in (https://github.com/ehb54/ultrascan-tickets/issues/480)
 
 ## 2025-Q1 Release
 
