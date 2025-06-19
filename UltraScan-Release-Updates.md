@@ -1,8 +1,13 @@
 ## TBD Next Release
 
+## 2025-Q2 Release
+
 ### Critical Updates
 
 ### Security Updates
+ * Operating system update for latest patches
+    * Operating system upgrade to RedHat 8.10 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.10_release_notes/index)
+    * Oracle Linux 8.10 [release notes](https://docs.oracle.com/en/operating-systems/oracle-linux/8/relnotes8.10/)
 
 ### New Features
  **GMP**: Report weight average values for s, f/f0, MW, and D for each integration range reported in the GMP report. Implemented in (https://github.com/ehb54/ultrascan3/pull/212)
