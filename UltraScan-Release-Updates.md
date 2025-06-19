@@ -11,6 +11,7 @@
 
 ### New Features
  **GMP**: Report weight average values for s, f/f0, MW, and D for each integration range reported in the GMP report. Implemented in (https://github.com/ehb54/ultrascan3/pull/212)
+
 **GMP**: Pseudo-3D plot defaults in report settings are changed to only report s vs. f/f0 by default. Implemented in (https://github.com/ehb54/ultrascan3/pull/213)
 
 ### Bugs fixed
