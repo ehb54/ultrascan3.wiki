@@ -27,6 +27,11 @@
 
 **GMP**: Report formatting improvements to make sure graphs all fit on one page, including their legend. Implemented in (https://github.com/ehb54/ultrascan3/pull/215)
 
+* Sql table bufferlink wouldn't ensure uniqueness for bufferID bufferComponentID pairs. Implemented in [DB#16](https://github.com/ehb54/us3_sql/pull/16)
+
+* Improved compatibility with Dash to Dock/Panel. Implemented in [Roles#10](https://github.com/KJSain/us3lims-roles/pull/10)
+
+* Fixed navigation issues on LIMS for certain pages resulting in resubmission of forms. Implemented in [DBINST#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
 
 ## 2025-Q1 Release
 
