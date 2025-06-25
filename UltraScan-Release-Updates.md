@@ -3,7 +3,8 @@
 ## 2025-Q2 Release
 
 ### Critical Updates
-
+ * MPI support library `mpich` upgraded from 4.1.1 to 4.2.3. This fixes an issue that can cause analysis jobs to incorrectly report `failed`. [SYS#506](https://github.com/ehb54/ultrascan-tickets/issues/506)
+ 
 ### Security Updates
  * Operating system update for latest patches
     * Operating system upgrade to RedHat 8.10 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.10_release_notes/index)
