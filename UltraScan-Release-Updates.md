@@ -3,7 +3,7 @@
 ## 2025-Q2 Release
 
 ### Critical Updates
- * MPI support library `mpich` upgraded from 4.1.1 to 4.2.3. This fixes an issue that can cause analysis jobs to incorrectly report `failed`. [[SYS#506](https://github.com/ehb54/ultrascan-tickets/issues/506)]
+ * MPI support library `mpich` upgraded from 4.1.1 to 4.2.3. This fixes an issue that can cause analysis jobs to incorrectly report `failed`. [[ISSUE#506](https://github.com/ehb54/ultrascan-tickets/issues/506)]
  
 ### Security Updates
  * Operating system update for latest patches
