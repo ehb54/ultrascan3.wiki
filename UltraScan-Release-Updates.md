@@ -34,6 +34,8 @@
 
 * Fixed navigation issues on LIMS for certain pages resulting in resubmission of forms. Implemented in [DBINST#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
 
+
+
 ## 2025-Q1 Release
 
 ### Critical Updates
@@ -71,12 +73,17 @@
 * **GUI/MPI**: Bug causing RMSD differences between Finite Element Model Viewer and fitting programs (desktop/mpi) when the experiment is at a temperatures other than 20 degrees is fixed.[US3/MPI#177](https://github.com/ehb54/ultrascan3/pull/177)
 * **GUI/MPI**: Reported RMSD of Monte Carlo simulations on Finite Element Model Viewer disagrees with MPI backend and GUI fitting program. Bug is fixed by reporting the RMSD of the combined model.[MPI#197](https://github.com/ehb54/ultrascan3/pull/197), [US3#200](https://github.com/ehb54/ultrascan3/pull/200)
 * **GUI**: Number of scans could differ when the experiment is not completely finished which causes issues with importing and editing the data. This bug is fixed by truncating scans in mismatched triples and hint the user about it.[US3#176](https://github.com/ehb54/ultrascan3/pull/176) 
+* **GUI**: Documentation updates would fail to build, this has been fixed. [[US3#208](https://github.com/ehb54/ultrascan3/pull/208)]
+* **GUI**: Unneeded dependency removed [[US3#210](https://github.com/ehb54/ultrascan3/pull/210)] 
+* **SOMO** : Trial make I(q) failed when `create average peaks` was previously selected. [[SOMO#218](https://github.com/ehb54/ultrascan3/pull/218)]
 
 ### Performance Updates
 * **LIMS**: Retrieving RSS feeds from TACC User News can slow down LIMS job submission when the RSS endpoint is not available (typically in an isolated network). This has been addressed in [[DBINST#40](https://github.com/ehb54/us3lims_dbinst/pull/40)] 
 
 ### Enhancements
 * **GUI**: The setup of a database connection was improved by striping whitespace, line break characters etc. from the user input, avoiding connection test failures caused by those [US3#181](https://github.com/ehb54/ultrascan3/pull/181)
+* **GUI**: Package build for Ubuntu 24.04 binaries [[US3#209](https://github.com/ehb54/ultrascan3/pull/209)] 
+* **UTIL**: Verbose description of database schema, function & procedure comparison results [[UTIL#15](https://github.com/ehb54/us3lims_dbutils/pull/15)].
 
 ### Deletions
 * **GUI**: The code of `programs/us_mwl_db_query`, which was a duplicate of `programs/us_mwlr_viewer` was deleted [US3#180](https://github.com/ehb54/ultrascan3/pull/180)
