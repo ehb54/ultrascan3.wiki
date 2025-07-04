@@ -34,8 +34,6 @@
 
 * Improved compatibility with Dash to Dock/Panel. Implemented in [Roles#10](https://github.com/KJSain/us3lims-roles/pull/10)
 
-* Fixed navigation issues on LIMS for certain pages resulting in resubmission of forms. Implemented in [DBINST#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
-
 * Fixed the issue where the 3D plot window in the species fit program had a fixed size.[US3#227](https://github.com/ehb54/ultrascan3/pull/227)
 
 * Fixed the issue where the Beckman tar.gz converter was unable to parse replicate experiments. [US3#204](https://github.com/ehb54/ultrascan3/pull/204)
