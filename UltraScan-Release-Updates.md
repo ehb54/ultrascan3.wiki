@@ -34,6 +34,10 @@
 
 * Fixed navigation issues on LIMS for certain pages resulting in resubmission of forms. Implemented in [DBINST#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
 
+* Resolved the issue where the 3D plot window in the species fit program had a fixed size.[US3#193](https://github.com/ehb54/ultrascan3/pull/227)
+
+
+
 
 
 ## 2025-Q1 Release
