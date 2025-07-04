@@ -23,6 +23,8 @@
 
 **GUI**: Simulation routine for modeling s, D and f from MW has been reworked to also offer buffer adjustments, and apparent and 20,W corrected hydrodynamic values. Implemented in [US3#223](https://github.com/ehb54/ultrascan3/pull/223)
 
+**GUI**: Added a new feature to select either midpoints or start points of bins in the custom grid program [US3#221](https://github.com/ehb54/ultrascan3/pull/221).
+
 ### Bugs fixed
  **Finite Element Simulations**: Fixed memory allocation issue when simulating experimental data in the ASTFEM Simulator GUI [US3#216](https://github.com/ehb54/ultrascan3/pull/216). Described in [ISSUE#480](https://github.com/ehb54/ultrascan-tickets/issues/480)
 
@@ -34,9 +36,9 @@
 
 * Fixed navigation issues on LIMS for certain pages resulting in resubmission of forms. Implemented in [DBINST#41](https://github.com/ehb54/us3lims_dbinst/pull/41)
 
-* Fixed the issue where the 3D plot window in the species fit program had a fixed size.[US3#193](https://github.com/ehb54/ultrascan3/pull/227)
+* Fixed the issue where the 3D plot window in the species fit program had a fixed size.[US3#227](https://github.com/ehb54/ultrascan3/pull/227)
 
-* Fixed the issue where the Beckman tar.gz converter was unable to parse replicate experiments. [US3#458](https://github.com/ehb54/ultrascan3/pull/204)
+* Fixed the issue where the Beckman tar.gz converter was unable to parse replicate experiments. [US3#204](https://github.com/ehb54/ultrascan3/pull/204)
 
 
 
