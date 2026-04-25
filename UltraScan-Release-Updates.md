@@ -1,5 +1,55 @@
 ## TBD Next Release
 
+## 2026-Q2 Release
+
+### Security Updates
+* **DB**: Fixed `get_modelDescsIDs` procedure that allowed unprivileged access to arbitrary models. Restricted access to owned models for regular users. [[US3_SQL#25](https://github.com/ehb54/us3_sql/pull/25)] / [[ISSUE#688](https://github.com/ehb54/ultrascan-tickets/issues/688)]
+* **LIMS**: Added server-side permission validation for POST requests when deleting queued jobs. [[DBINST#46](https://github.com/ehb54/us3lims_dbinst/pull/46)] / [[ISSUE#680](https://github.com/ehb54/ultrascan-tickets/issues/680)]
+* **GUI**: Patched a buffer overflow vulnerability in `us_crypto` caused by master passwords exceeding 16 bytes. [[ISSUE#555](https://github.com/ehb54/ultrascan-tickets/issues/555)]
+* **DB**: Removed sticky session authentication. The system now strictly verifies the user by checking the password for each request. [[US3_SQL#26](https://github.com/ehb54/us3_sql/pull/26)] / [[ISSUE#706](https://github.com/ehb54/ultrascan-tickets/issues/706)]
+
+### New Features
+* **LIMS**: Overhauled the Job Queue Viewer. Added a summary table, persistent state tracking via `sessionStorage`, and bulk deletion capabilities for datasets, run IDs, and analysis types. [[DBINST#46](https://github.com/ehb54/us3lims_dbinst/pull/46)] / [[ISSUE#734](https://github.com/ehb54/ultrascan-tickets/issues/734)] / [[ISSUE#80](https://github.com/ehb54/ultrascan-tickets/issues/80)]
+* **GUI**: Added direct canvas click-to-exclude functionality for individual scans in `us_edit`. [[US3#388](https://github.com/ehb54/ultrascan3/pull/388)] / [[ISSUE#781](https://github.com/ehb54/ultrascan-tickets/issues/781)]
+* **GUI**: Added the ability to edit multiple curves in a plot at the same without changing the color, unless the user explicitly selected a new color. [[US3#388](https://github.com/ehb54/ultrascan3/pull/388)] / [[ISSUE#771](https://github.com/ehb54/ultrascan-tickets/issues/771)]
+
+### Performance Updates
+* **LIMS**: Replaced redundant row-by-row queries with batched SQL logic for job status information, drastically reducing load times for large job queues. [[DBINST#46](https://github.com/ehb54/us3lims_dbinst/pull/46)] / [[ISSUE#734](https://github.com/ehb54/ultrascan-tickets/issues/734)]
+
+### Bugs fixed
+* **GUI**: Fixed zoom stack reset bug in `US_Plot` that broke axis scaling upon zoom button press. [[US3#406](https://github.com/ehb54/ultrascan3/pull/406)] / [[ISSUE#810](https://github.com/ehb54/ultrascan-tickets/issues/810)]
+* **GUI**: Aligned broken GUI help button links with the new Sphinx documentation structure. [[US3#408](https://github.com/ehb54/ultrascan3/pull/408)] / [[ISSUE#803](https://github.com/ehb54/ultrascan-tickets/issues/803)]
+* **Simulation**: Fixed ASTFEM Simulator failure to run Band-Forming Experiments (BFE). Corrected zero-concentration checks and y-axis scaling logic. [[US3#399](https://github.com/ehb54/ultrascan3/pull/399)] / [[ISSUE#801](https://github.com/ehb54/ultrascan-tickets/issues/801)]
+* **GUI**: Prevented `us_solution_gui` from accepting solution creation without a designated analyte. [[US3#397](https://github.com/ehb54/ultrascan3/pull/397)] / [[ISSUE#787](https://github.com/ehb54/ultrascan-tickets/issues/787)]
+* **Build**: Fixed Qt6 missing plugins and OpenSSL applink shim failures for Windows MSVC builds. [[US3#389](https://github.com/ehb54/ultrascan3/pull/389)] / [[ISSUE#786](https://github.com/ehb54/ultrascan-tickets/issues/786)]
+* **Build**: Fixed database connection crashes on Windows resulting from `vcpkg` defaulting to Schannel over OpenSSL for `libmariadb`. [[US3#344](https://github.com/ehb54/ultrascan3/pull/344)] / [[ISSUE#687](https://github.com/ehb54/ultrascan-tickets/issues/687)]
+* **Build**: Fixed Windows release CMake builds that failed due to incompatible PNG icons and spawned rogue console windows. [[US3#365](https://github.com/ehb54/ultrascan3/pull/365)] / [[ISSUE#738](https://github.com/ehb54/ultrascan-tickets/issues/738)]
+* **GUI**: Repaired `us_pseudo_absorbance` module to accurately copy and rename timestate files during intensity data conversion. [[US3#386](https://github.com/ehb54/ultrascan3/pull/386)] / [[ISSUE#783](https://github.com/ehb54/ultrascan-tickets/issues/783)]
+* **GUI**: Fixed database corruption caused by changing the master password in `us_config`. Re-encryption logic now properly handles investigator passwords. [[US3#385](https://github.com/ehb54/ultrascan3/pull/385)] / [[ISSUE#782](https://github.com/ehb54/ultrascan-tickets/issues/782)]
+* **GUI**: Fixed distorted Y-axis output in `us_plot3d` when "Reverse Y" is toggled. [[US3#391](https://github.com/ehb54/ultrascan3/pull/391)] / [[ISSUE#753](https://github.com/ehb54/ultrascan-tickets/issues/753)]
+* **GUI**: Fixed the 2DSA, Dc/dt, PCSA reset button failing to clear dataset parameters from memory and the GUI. [[US3#364](https://github.com/ehb54/ultrascan3/pull/364)] / [[ISSUE#690](https://github.com/ehb54/ultrascan-tickets/issues/690)]
+* **GUI**: Suppressed false-positive warnings about calculated vbar differences when creating proteins with no sequence. [[US3#392](https://github.com/ehb54/ultrascan3/pull/392)] / [[ISSUE#637](https://github.com/ehb54/ultrascan-tickets/issues/637)]
+* **GUI**: Disabled automatic recursive deletion of the output directory in `us_astfem_sim` when cancelling a save. Overwrites now require explicit user confirmation. [[US3#294](https://github.com/ehb54/ultrascan3/pull/294)] / [[ISSUE#603](https://github.com/ehb54/ultrascan-tickets/issues/603)]
+* **GUI**: Corrected math error in standard deviation calculation within `us_ga_init` to accurately reflect concentration weighting. [[US3#256](https://github.com/ehb54/ultrascan3/pull/256)] / [[ISSUE#542](https://github.com/ehb54/ultrascan-tickets/issues/542)]
+* **GUI**: Fixed reproducible application crash in `us_edit` when clicking "Specify Top/Bottom" by properly initializing baseline correction UI elements. [[US3#241](https://github.com/ehb54/ultrascan3/pull/241)] / [[ISSUE#525](https://github.com/ehb54/ultrascan-tickets/issues/525)]
+* **GUI**: Fixed early return logic in `US_Buffer::saveToDB` that previously bypassed saving buffer components, spectra, and local files for new GUIDs. [[US3#278](https://github.com/ehb54/ultrascan3/pull/278)] / [[ISSUE#579](https://github.com/ehb54/ultrascan-tickets/issues/579)]
+* **GUI**: Addressed false positive "bad timestate" warnings for 5000 RPM slow-running experiments with gear-shifting delays via `TIMESTATE_TYPE` metadata checks. [[US3#384](https://github.com/ehb54/ultrascan3/pull/384)] / [[ISSUE#692](https://github.com/ehb54/ultrascan-tickets/issues/692)]
+* **GUI**: Added null pointer checks to `us_data_loader` to resolve static analysis crash warnings. [[US3#279](https://github.com/ehb54/ultrascan3/pull/279)] / [[ISSUE#580](https://github.com/ehb54/ultrascan-tickets/issues/580)]
+
+### Enhancements
+* **Build/Core**: Completed groundwork for Qt6 migration. Replaced deprecated components (`QRegExp`, `QString::SkipEmptyParts`, `QTime`, `QPrinter`, `qrand`, `QFontMetrics::width`), replaced ambiguous widget parenting (updated `0, 0` to `nullptr, Qt::WindowFlags()`), and enforced deprecation errors for future-proofing. [[US3#300](https://github.com/ehb54/ultrascan3/pull/300)] / [[US3#293](https://github.com/ehb54/ultrascan3/pull/293)] / [[US3#285](https://github.com/ehb54/ultrascan3/pull/285)] / [[ISSUE#627](https://github.com/ehb54/ultrascan-tickets/issues/627)] / [[ISSUE#593](https://github.com/ehb54/ultrascan-tickets/issues/593)]
+* **GUI**: Added an "unclick all methods" checkbox to the discrete distributions program (`us_ddistr_combine`) for rapid analysis filtering. [[US3#390](https://github.com/ehb54/ultrascan3/pull/390)] / [[ISSUE#769](https://github.com/ehb54/ultrascan-tickets/issues/769)]
+* **GUI**: Deactivation of ultrascan controlled window positioning. Introduced `auto_positioning` flag in advanced config to enable previous legacy behavior. [[US3#297](https://github.com/ehb54/ultrascan3/pull/297)] / [[ISSUE#340](https://github.com/ehb54/ultrascan-tickets/issues/340)]
+* **GUI**: Refactored user-level synchronization. UltraScan now caches the master password prompt to eliminate redundant database authentication loops across parallel modules. [[US3#297](https://github.com/ehb54/ultrascan3/pull/297)] / [[ISSUE#618](https://github.com/ehb54/ultrascan-tickets/issues/618)]
+* **Build**: Updated all hardcoded repository tracking from `master` to `main` across CI workflows, build scripts, and Dockerfiles to fix systemic build failures. [[US3#297](https://github.com/ehb54/ultrascan3/pull/297)] / [[ISSUE#616](https://github.com/ehb54/ultrascan-tickets/issues/616)]
+* **Docs**: Transitioned build system to compile the Sphinx PDF internally for correct static HTML linking, and updated LaTeX fonts to support Unicode. [[US3#408](https://github.com/ehb54/ultrascan3/pull/408)]
+* **Docs**: Added explicit documentation definitions for advanced settings parameters (`SetSpeedResolution`, `normCutoff`, `2dsaFinalNoiseOnly`, etc.) in the manual. [[US3#263](https://github.com/ehb54/ultrascan3/pull/263)] / [[ISSUE#550](https://github.com/ehb54/ultrascan-tickets/issues/550)]
+* **Build**: Eliminated standalone compilation of `us_fit_meniscus_lib`. The executable now links directly to `us_program_common` to streamline CMake overhead. [[US3#360](https://github.com/ehb54/ultrascan3/pull/360)] / [[ISSUE#729](https://github.com/ehb54/ultrascan-tickets/issues/729)]
+* **DB**: Corrected SQL comment syntax (`-- ` with trailing whitespace) to strictly align with MariaDB and MySQL parsing engines. [[US3_SQL#27](https://github.com/ehb54/us3_sql/pull/27)] / [[ISSUE#705](https://github.com/ehb54/ultrascan-tickets/issues/705)]
+* **Core**: Centralized acceleration validation into `US_AstfemMath::check_acceleration` for tighter control and better user reporting on non-linear speed profiles. [[US3#262](https://github.com/ehb54/ultrascan3/pull/262)] / [[ISSUE#551](https://github.com/ehb54/ultrascan-tickets/issues/551)]
+* **CI/CD**: Added automation to tag closed issues directly to the target release milestone. [[Tickets#582](https://github.com/ehb54/ultrascan-tickets/pull/582)] / [[ISSUE#583](https://github.com/ehb54/ultrascan-tickets/issues/583)]
+* **Tests**: Centralized `QRegularExpression` handling and implemented a comprehensive test suite (`US_RegexTest`) to automatically validate regex patterns across the codebase. [[US3#355](https://github.com/ehb54/ultrascan3/pull/355)] / [[ISSUE#698](https://github.com/ehb54/ultrascan-tickets/issues/698)]
+
 ## 2025-Q2 Release
 
 ### Critical Updates
