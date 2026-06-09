@@ -1,6 +1,6 @@
 ## TBD Next Release
 
-## 2026-Q1 Release
+## 2026-Q2 Release (TBD)
 
 ### Security Updates
 * **DB**: Fixed `get_modelDescsIDs` procedure that allowed unprivileged access to arbitrary models. Restricted access to owned models for regular users. [[US3_SQL#25](https://github.com/ehb54/us3_sql/pull/25)] / [[ISSUE#688](https://github.com/ehb54/ultrascan-tickets/issues/688)]
