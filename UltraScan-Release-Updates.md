@@ -3,6 +3,9 @@
 ## 2026-Q2 Release (TBD)
 
 ### Security Updates
+ * Operating system update for latest patches
+    * Operating system upgrade to RedHat 8.10 [release notes](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.10_release_notes/index)
+    * Oracle Linux 8.10 [release notes](https://docs.oracle.com/en/operating-systems/oracle-linux/8/relnotes8.10/)
 * **DB**: Fixed `get_modelDescsIDs` procedure that allowed unprivileged access to arbitrary models. Restricted access to owned models for regular users. [[US3_SQL#25](https://github.com/ehb54/us3_sql/pull/25)] / [[ISSUE#688](https://github.com/ehb54/ultrascan-tickets/issues/688)]
 * **LIMS**: Added server-side permission validation for POST requests when deleting queued jobs. [[DBINST#46](https://github.com/ehb54/us3lims_dbinst/pull/46)] / [[ISSUE#680](https://github.com/ehb54/ultrascan-tickets/issues/680)]
 * **GUI**: Patched a buffer overflow vulnerability in `us_crypto` caused by master passwords exceeding 16 bytes. [[ISSUE#555](https://github.com/ehb54/ultrascan-tickets/issues/555)]
