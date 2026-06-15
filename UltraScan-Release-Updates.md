@@ -67,6 +67,7 @@
 * **Tests**: Centralized `QRegularExpression` handling and implemented a comprehensive test suite (`US_RegexTest`) to automatically validate regex patterns across the codebase. [[US3#355](https://github.com/ehb54/ultrascan3/pull/355)] / [[ISSUE#698](https://github.com/ehb54/ultrascan-tickets/issues/698)]
 * US3 GMP: Added display of single-channel replicate groups (replicate groups consisting of only one replicate, such as a reference channel) in the "Replicate Groups Averaging Results" section of GMP reports; these entries now appear without a standard deviation, consistent with behavior in earlier versions. [[US3#394](https://github.com/ehb54/ultrascan3/pull/394)] / [[ISSUE#785](https://github.com/ehb54/ultrascan-tickets/issues/785)]
 * GRIDCTL: Added autoflow support for 2DSA-CG (Custom Grid) job submission in the grid-control submit daemon; both the updated GRIDCTL and LIMS components must be deployed together, and GMP clients using custom-grid analysis workflows should verify job submission and queue behavior after upgrading. [[GRIDCTL#18](https://github.com/ehb54/us3lims_gridctl/pull/18)] / [[LIMS#45](https://github.com/ehb54/us3lims_dbinst/pull/45)] / [[ISSUE#552](https://github.com/ehb54/ultrascan-tickets/issues/552)]
+* **US3 GMP**: Ask user to confirm program closure to avoid unsaved data loss [[US3#341](https://github.com/ehb54/ultrascan3/pull/341)] / [[ISSUE#678](https://github.com/ehb54/ultrascan-tickets/issues/678)] 
 
 
 
