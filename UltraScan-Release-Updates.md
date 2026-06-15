@@ -15,7 +15,8 @@
 * **LIMS**: Overhauled the Job Queue Viewer. Added a summary table, persistent state tracking via `sessionStorage`, and bulk deletion capabilities for datasets, run IDs, and analysis types. [[DBINST#46](https://github.com/ehb54/us3lims_dbinst/pull/46)] / [[ISSUE#734](https://github.com/ehb54/ultrascan-tickets/issues/734)] / [[ISSUE#80](https://github.com/ehb54/ultrascan-tickets/issues/80)]
 * **GUI**: Added direct canvas click-to-exclude functionality for individual scans in `us_edit`. [[US3#388](https://github.com/ehb54/ultrascan3/pull/388)] / [[ISSUE#781](https://github.com/ehb54/ultrascan-tickets/issues/781)]
 * **GUI**: Added the ability to edit multiple curves in a plot at the same time without changing the color, unless the user explicitly selected a new color. [[US3#388](https://github.com/ehb54/ultrascan3/pull/388)] / [[ISSUE#771](https://github.com/ehb54/ultrascan-tickets/issues/771)]
-* **US3 GMP** Enable populating ReportItems from external *.gadistro.dat and *.sol_integ.stats files; overwriting and appending modes [[US3#353](https://github.com/ehb54/ultrascan3/pull/353)] / [[ISSUE#693](https://github.com/ehb54/ultrascan-tickets/issues/693)]
+* **US3 GMP**: Enable populating ReportItems from external *.gadistro.dat and *.sol_integ.stats files; overwriting and appending modes [[US3#353](https://github.com/ehb54/ultrascan3/pull/353)] / [[ISSUE#693](https://github.com/ehb54/ultrascan-tickets/issues/693)]
+* **US3 GMP**: Added ability to Approve/Reject GMP Report during e-Signature process [[US3#342](https://github.com/ehb54/ultrascan3/pull/342)] / [[ISSUE#685](https://github.com/ehb54/ultrascan-tickets/issues/685)]
 
 ### Performance Updates
 * **LIMS**: Replaced redundant row-by-row queries with batched SQL logic for job status information, drastically reducing load times for large job queues. [[DBINST#46](https://github.com/ehb54/us3lims_dbinst/pull/46)] / [[ISSUE#734](https://github.com/ehb54/ultrascan-tickets/issues/734)]
