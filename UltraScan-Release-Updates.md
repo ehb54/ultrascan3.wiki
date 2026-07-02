@@ -1,6 +1,6 @@
 ## TBD Next Release
 
-## 2026-Q2 Release (TBD)
+## 2026-Q2 Release
 
 ### Security Updates
  * Operating system update for latest patches
