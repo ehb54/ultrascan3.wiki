@@ -1,5 +1,33 @@
 ## TBD Next Release
 
+## Version 4.2.0 Build ???? release-2026-Q3
+
+### New Features
+
+* **US3**: Added the perceiver, a new dialog that builds a residue entry from a loaded structure. GMP clients should verify bead models built from perceiver-generated residue entries. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)] / \[[[ISSUE#1016](https://github.com/ehb54/ultrascan-tickets/issues/1016)](https://github.com/ehb54/ultrascan-tickets/issues/1016)]
+* **US3**: Added function HPLC/KIN to recompute SDs \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
+* **US3**: Added the GRPY shell reduction with its error-estimating ladder, along with its module documentation. \[[[ISSUE#1016](https://github.com/ehb54/ultrascan-tickets/issues/1016)](https://github.com/ehb54/ultrascan-tickets/issues/1016)]
+* **US3**: Added UV-Vis `gui\_script` commands. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
+
+### Performance Updates
+
+* **US3**: Improved GRPY calculation speed substantially by running the new C++ solver in parallel, removing the previous Docker requirement. \[[[ISSUE#1016](https://github.com/ehb54/ultrascan-tickets/issues/1016)](https://github.com/ehb54/ultrascan-tickets/issues/1016)]
+* **LIMS**: Changed the default compressor in `uslims\_daily\_backup.php` from `gzip` to parallel `pigz`, overridable per site through `$compresswith` and `$compressext` in `db\_config.php`. Hosts without `pigz` installed must install it or set the override before the next daily backup runs. \[[[ISSUE#949](https://github.com/ehb54/ultrascan-tickets/issues/949)](https://github.com/ehb54/ultrascan-tickets/issues/949)]
+
+### Bugs fixed
+
+* **US3**: Fixed `Crop Common` dropping points in SOMO SAXS HPLC/KIN, MALS, DAD/UV-Vis, MALS-SAXS, and SAXS-Buffer, where the same physical q value stored to six significant figures in different files failed to match; matching is now tolerance-based and retained points keep their original q, I, and sd values. GMP clients should re-check common q-ranges on multi-sample datasets, which will now retain more points than before. \[[[US3#478](https://github.com/ehb54/ultrascan3/pull/478)](https://github.com/ehb54/ultrascan3/pull/478)] / \[[[ISSUE#962](https://github.com/ehb54/ultrascan-tickets/issues/962)](https://github.com/ehb54/ultrascan-tickets/issues/962)]
+* **US3**: Corrected SOMO parameter-file entries for hybridization, the Mo series, SAXS excluded volume, and vbar. These values feed hydrodynamic and SAXS calculations, so GMP clients should re-validate affected results against previously accepted values. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
+* **US3**: Fixed user-interface and curve-fitting defects across the SOMO HPLC, SAXS, and MALS modules, including the Make I(q) average calculation. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
+* **US3**: Fixed RasMol viewer lifecycle handling and deuterium atom skipping in SOMO structure display. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
+
+### Enhancements
+
+* **US3**: Updated the bundled RasMol viewer to a modernized SDL3 build in the Linux, macOS, and Windows packages; the macOS binary is now universal and no longer requires XQuartz, the Windows binary is 64-bit rather than 32-bit, and `rasmol.hlp` now ships next to the executable. RasMol is also now installed on Debian-family LIMS hosts, which previously did not receive it, so GMP clients should verify the viewer launches from SOMO after upgrading. \[[[WINPKG#14](https://github.com/ehb54/us3_windows_packaging/pull/14)](https://github.com/ehb54/us3_windows_packaging/pull/14)] / \[[[OSXPKG#7](https://github.com/ehb54/us3_osx_packaging/pull/7)](https://github.com/ehb54/us3_osx_packaging/pull/7)] / \[[[ROLES#11](https://github.com/ehb54/us3lims-roles/pull/11)](https://github.com/ehb54/us3lims-roles/pull/11)] / \[[[US3#494](https://github.com/ehb54/ultrascan3/pull/494)](https://github.com/ehb54/ultrascan3/pull/494)] / \[[[US3#495](https://github.com/ehb54/ultrascan3/pull/495)](https://github.com/ehb54/ultrascan3/pull/495)] / \[[[ISSUE#981](https://github.com/ehb54/ultrascan-tickets/issues/981)](https://github.com/ehb54/ultrascan-tickets/issues/981)]
+* **US3**: Fixed SOMO version identification, which previously left `US\_Version\_string` empty in every build. GMP clients should record the displayed SOMO version as part of installation validation. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
+* **US3**: Added an alpha-D-glucose (`GLC`) residue entry to `somo.residue.new`, allowing bead modelling of structures containing that residue. \[[[ISSUE#1016](https://github.com/ehb54/ultrascan-tickets/issues/1016)](https://github.com/ehb54/ultrascan-tickets/issues/1016)]
+* **LIMS**: Added backup validation to `uslims\_db\_binary\_backup.php`, including a free-space preflight before the database is stopped and a per-file integrity comparison of the copied tree while the database is still down. The backup now contains `SHA256SUMS.txt`, `FILE\_MANIFEST.txt`, and `BACKUP\_MANIFEST.txt`, which GMP clients can use as restore-time verification evidence. \[[[ISSUE#951](https://github.com/ehb54/ultrascan-tickets/issues/951)](https://github.com/ehb54/ultrascan-tickets/issues/951)]
+
 ## Version 4.1.0 build 9215 release-2026-Q2
 
 ### Security Updates
