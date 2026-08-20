@@ -8,11 +8,14 @@
 * **US3**: Added function HPLC/KIN to recompute SDs \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
 * **US3**: Added the GRPY shell reduction with its error-estimating ladder, along with its module documentation. \[[[ISSUE#1016](https://github.com/ehb54/ultrascan-tickets/issues/1016)](https://github.com/ehb54/ultrascan-tickets/issues/1016)]
 * **US3**: Added UV-Vis `gui\_script` commands. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
+* **US3**: Added light and dark color-scheme support with updated default colors and consistent styling for plots, legends, read-only fields, and other interface elements. [[US3#505](https://github.com/ehb54/ultrascan3/pull/505)] / [[ISSUE#999](https://github.com/ehb54/ultrascan-tickets/issues/999)]
+* **US3 GMP**: Extended GMP:dataDisk uploads to support pure RI, pure IP, and mixed RI/IP data; matching A/B channel and wavelength checks now apply only to the RI portion. [[US3#479](https://github.com/ehb54/ultrascan3/pull/479)] / [[ISSUE#954](https://github.com/ehb54/ultrascan-tickets/issues/954)]
 
 ### Performance Updates
 
 * **US3**: Improved GRPY calculation speed substantially by running the new C++ solver in parallel, removing the previous Docker requirement. \[[[ISSUE#1016](https://github.com/ehb54/ultrascan-tickets/issues/1016)](https://github.com/ehb54/ultrascan-tickets/issues/1016)]
 * **LIMS**: Changed the default compressor in `uslims\_daily\_backup.php` from `gzip` to parallel `pigz`, overridable per site through `$compresswith` and `$compressext` in `db\_config.php`. Hosts without `pigz` installed must install it or set the override before the next daily backup runs. \[[[ISSUE#949](https://github.com/ehb54/ultrascan-tickets/issues/949)](https://github.com/ehb54/ultrascan-tickets/issues/949)]
+* **US3 GMP**: Improved GMP Audit Trail, GMP e-Signatures, and Reassign Reviewers record selection with proportional scan progress, session caching, and cancellable list refreshes. GMP testing should verify the initial scan, cached reopening, refresh cancellation without losing the previous list, and correctly centered master-password prompts; no database schema changes are required. [[US3#479](https://github.com/ehb54/ultrascan3/pull/479)] / [[ISSUE#963](https://github.com/ehb54/ultrascan-tickets/issues/963)]
 
 ### Bugs fixed
 
@@ -20,6 +23,7 @@
 * **US3**: Corrected SOMO parameter-file entries for hybridization, the Mo series, SAXS excluded volume, and vbar. These values feed hydrodynamic and SAXS calculations, so GMP clients should re-validate affected results against previously accepted values. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
 * **US3**: Fixed user-interface and curve-fitting defects across the SOMO HPLC, SAXS, and MALS modules, including the Make I(q) average calculation. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
 * **US3**: Fixed RasMol viewer lifecycle handling and deuterium atom skipping in SOMO structure display. \[[[US3#517](https://github.com/ehb54/ultrascan3/pull/517)](https://github.com/ehb54/ultrascan3/pull/517)] / \[[[ISSUE#1009](https://github.com/ehb54/ultrascan-tickets/issues/1009)](https://github.com/ehb54/ultrascan-tickets/issues/1009)]
+* **US3**: Fixed Analyte Management and Export OpenAUC Data menu items that could fail silently to launch in application packages produced through the current build system. [[US3#417](https://github.com/ehb54/ultrascan3/pull/417)] / [[ISSUE#800](https://github.com/ehb54/ultrascan-tickets/issues/800)]
 
 ### Enhancements
 
