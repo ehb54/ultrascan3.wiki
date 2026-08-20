@@ -15,7 +15,7 @@
 
 * **US3**: Improved GRPY calculation speed substantially by running the new C++ solver in parallel, removing the previous Docker requirement. \[[[ISSUE#1016](https://github.com/ehb54/ultrascan-tickets/issues/1016)](https://github.com/ehb54/ultrascan-tickets/issues/1016)]
 * **LIMS**: Changed the default compressor in `uslims\_daily\_backup.php` from `gzip` to parallel `pigz`, overridable per site through `$compresswith` and `$compressext` in `db\_config.php`. Hosts without `pigz` installed must install it or set the override before the next daily backup runs. \[[[ISSUE#949](https://github.com/ehb54/ultrascan-tickets/issues/949)](https://github.com/ehb54/ultrascan-tickets/issues/949)]
-* **US3 GMP**: Improved GMP Audit Trail, GMP e-Signatures, and Reassign Reviewers record selection with proportional scan progress, session caching, and cancellable list refreshes. GMP testing should verify the initial scan, cached reopening, refresh cancellation without losing the previous list, and correctly centered master-password prompts; no database schema changes are required. [[US3#479](https://github.com/ehb54/ultrascan3/pull/479)] / [[ISSUE#963](https://github.com/ehb54/ultrascan-tickets/issues/963)]
+* **US3 GMP**: Improved GMP Audit Trail, GMP e-Signatures, and Reassign Reviewers record selection with proportional scan progress, session caching, and cancellable list refreshes. \[[US3#479](https://github.com/ehb54/ultrascan3/pull/479)] / [[ISSUE#963](https://github.com/ehb54/ultrascan-tickets/issues/963)]
 
 ### Bugs fixed
 
