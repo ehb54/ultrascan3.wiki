@@ -1,6 +1,6 @@
 ## TBD Next Release
 
-## Version 4.2.0 Build 9471 release-2026-Q3
+## Version 4.2.0 build 9471 release-2026-Q3
 
 ### New Features
 
